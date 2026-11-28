@@ -5,7 +5,7 @@
 // The pump.fun link is derived from CA.
 window.GONDOLA = {
   CA: '',
-  KEEPER_URL: '',
+  KEEPER_URL: 'https://keeper-production-ccd1128b.up.railway.app',
   X_URL: 'https://x.com/GondolaLocker',
   TG_STICKERS_URL: '',
   SITE_URL: 'https://gondola.locker'
