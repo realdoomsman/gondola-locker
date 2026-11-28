@@ -3,82 +3,178 @@
     {
       "file": "01_still_standing.png",
       "title": "still standing.",
-      "alt": "Four panels. A red chart: market dumps 40%. A crowd of stick people screams with their hands up. Gondola stands in front of the chart. A week later he is standing in exactly the same spot with a cobweb between his legs. Caption: still standing."
+      "alt": "Four panels. A red chart: market dumps 40%. A crowd of stick people screams with their hands up. Gondola stands in front of the chart. A week later he is standing in exactly the same spot with a cobweb between his legs. Caption: still standing.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 40375,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/01_still_standing.webp"
     },
     {
       "file": "02_he_had_hands.png",
       "title": "he had hands.",
-      "alt": "Four panels. A grinning stick guy with big hands stands next to Gondola: i'm never selling. The chart goes red, -12%, and he sweats. At -13% he jabs a giant SELL button with both hands. Last panel: Gondola alone, the guy walking off in the distance. Caption: he had hands."
+      "alt": "Four panels. A grinning stick guy with big hands stands next to Gondola: i'm never selling. The chart goes red, -12%, and he sweats. At -13% he jabs a giant SELL button with both hands. Last panel: Gondola alone, the guy walking off in the distance. Caption: he had hands.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 42386,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/02_he_had_hands.webp"
     },
     {
       "file": "03_sell_button.png",
       "title": "he looked at it.",
-      "alt": "Four panels. A salesman in a red tie shows Gondola a phone with a big red SELL button: one button. that's all. He holds it right up to Gondola: just press it. Gondola looks at it. Last panel: the salesman is gone, the phone is lying on the floor and Gondola is still looking at it. Caption: he looked at it."
+      "alt": "Four panels. A salesman in a red tie shows Gondola a phone with a big red SELL button: one button. that's all. He holds it right up to Gondola: just press it. Gondola looks at it. Last panel: the salesman is gone, the phone is lying on the floor and Gondola is still looking at it. Caption: he looked at it.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 34023,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/03_sell_button.webp"
     },
     {
       "file": "04_therapy.png",
       "title": "session 2.",
-      "alt": "Four panels in a therapist's office. Gondola sits on a green couch. The therapist asks: and how does the market make you feel? Gondola answers with an empty speech bubble. The therapist writes it down: honestly? same. Last panel, session 2: the therapist lies on the couch and Gondola stands by the stool."
+      "alt": "Four panels in a therapist's office. Gondola sits on a green couch. The therapist asks: and how does the market make you feel? Gondola answers with an empty speech bubble. The therapist writes it down: honestly? same. Last panel, session 2: the therapist lies on the couch and Gondola stands by the stool.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 37556,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/04_therapy.webp"
     },
     {
       "file": "05_origin.png",
       "title": "gondola was not a mistake.",
-      "alt": "Four panels. Summer 2015, Ylilauta: an old CRT monitor shows MS Paint with a freshly drawn Gondola. The imageboard post: anonymous, 2015, a picture of Gondola, replies asking what is this. November 2015, Krautchan: gondola was not a mistake. 2026: Gondola stands on a hill at sunset. Caption: still watching."
+      "alt": "Four panels. Summer 2015, Ylilauta: an old CRT monitor shows MS Paint with a freshly drawn Gondola. The imageboard post: anonymous, 2015, a picture of Gondola, replies asking what is this. November 2015, Krautchan: gondola was not a mistake. 2026: Gondola stands on a hill at sunset. Caption: still watching.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 36592,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/05_origin.webp"
     },
     {
       "file": "06_the_lock.png",
       "title": "check it yourself.",
-      "alt": "Four panels. Fees come in: coins rain on the grey gondola bot. The bot buys: it presses a green BUY button. It locks the bag for 4 years: a money bag with a padlock. Last panel: Gondola stands next to the locked bag. Caption: check it yourself."
+      "alt": "Four panels. Fees come in: coins rain on the grey gondola bot. The bot buys: it presses a green BUY button. It locks the bag for 4 years: a money bag with a padlock. Last panel: Gondola stands next to the locked bag. Caption: check it yourself.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 32834,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/06_the_lock.webp"
     },
     {
       "file": "07_party.png",
       "title": "4am.",
-      "alt": "Four panels at a party. Everyone in party hats is staring at their phones. A guest asks Gondola: what are you trading tonight? Gondola just stands by the window. 4am: everyone is passed out on the floor next to red phones; Gondola is still at the window watching the sun come up."
+      "alt": "Four panels at a party. Everyone in party hats is staring at their phones. A guest asks Gondola: what are you trading tonight? Gondola just stands by the window. 4am: everyone is passed out on the floor next to red phones; Gondola is still at the window watching the sun come up.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 37507,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/07_party.webp"
     },
     {
       "file": "08_wen.png",
       "title": "he never asked.",
-      "alt": "Three wide panels. A stick guy asks wen? Then three people shout wen?? and wen!! Last panel: Gondola, seen from behind, standing on a hill at sunset. Caption: he never asked."
+      "alt": "Three wide panels. A stick guy asks wen? Then three people shout wen?? and wen!! Last panel: Gondola, seen from behind, standing on a hill at sunset. Caption: he never asked.",
+      "w": 1080,
+      "h": 1242,
+      "bytes": 34669,
+      "tw": 261,
+      "th": 300,
+      "thumb": "thumbs/08_wen.webp"
     },
     {
       "file": "09_hands_up.png",
       "title": "no hands.",
-      "alt": "A classroom. The teacher asks: hands up if you sold the bottom. Every student raises both hands. Then: hands up if you're still holding. Nobody raises a hand; Gondola stands in the back row. Last wide panel: the whole class turns to look at Gondola. Caption: no hands."
+      "alt": "A classroom. The teacher asks: hands up if you sold the bottom. Every student raises both hands. Then: hands up if you're still holding. Nobody raises a hand; Gondola stands in the back row. Last wide panel: the whole class turns to look at Gondola. Caption: no hands.",
+      "w": 1080,
+      "h": 1020,
+      "bytes": 33483,
+      "tw": 300,
+      "th": 283,
+      "thumb": "thumbs/09_hands_up.webp"
     },
     {
       "file": "10_four_years.png",
       "title": "4 years later.",
-      "alt": "Four panels. A job interviewer asks Gondola: where do you see yourself in 4 years? Gondola stands there. The interviewer: ...here? 4 years later: the desk is empty and covered in cobwebs, the calendar says 2030, Gondola is still standing in the same spot."
+      "alt": "Four panels. A job interviewer asks Gondola: where do you see yourself in 4 years? Gondola stands there. The interviewer: ...here? 4 years later: the desk is empty and covered in cobwebs, the calendar says 2030, Gondola is still standing in the same spot.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 36711,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/10_four_years.webp"
     },
     {
       "file": "11_campfire.png",
       "title": "yes.",
-      "alt": "Three wide panels by a campfire at night. A friend asks: you gonna watch the chart all night? Gondola stands side-on, looking down at a phone propped by the fire. Later the friend is asleep. At sunrise Gondola is in exactly the same spot. Caption: yes."
+      "alt": "Three wide panels by a campfire at night. A friend asks: you gonna watch the chart all night? Gondola stands side-on, looking down at a phone propped by the fire. Later the friend is asleep. At sunrise Gondola is in exactly the same spot. Caption: yes.",
+      "w": 1080,
+      "h": 1362,
+      "bytes": 33811,
+      "tw": 238,
+      "th": 300,
+      "thumb": "thumbs/11_campfire.webp"
     },
     {
       "file": "12_what_does_it_do.png",
       "title": "nothing. he watches.",
-      "alt": "Four panels. A guy with a megaphone yells at Gondola: what does it even do? Gondola stands there. The guy: like, what's the utility? Last panel: the guy sits on a hill next to Gondola at sunset, both watching. Caption: nothing. he watches."
+      "alt": "Four panels. A guy with a megaphone yells at Gondola: what does it even do? Gondola stands there. The guy: like, what's the utility? Last panel: the guy sits on a hill next to Gondola at sunset, both watching. Caption: nothing. he watches.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 40444,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/12_what_does_it_do.webp"
     },
     {
       "file": "13_sellers_anonymous.png",
       "title": "they sat with that.",
-      "alt": "Four panels at a support group. A man stands: hi, i'm kevin. i sold the bottom. The circle: hi kevin. The leader turns to Gondola: and you? Gondola answers with an empty speech bubble. Caption: they sat with that for a while."
+      "alt": "Four panels at a support group. A man stands: hi, i'm kevin. i sold the bottom. The circle: hi kevin. The leader turns to Gondola: and you? Gondola answers with an empty speech bubble. Caption: they sat with that for a while.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 34832,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/13_sellers_anonymous.webp"
     },
     {
       "file": "14_gallery.png",
       "title": "he walks into scenes.",
-      "alt": "Four panels in a museum. A visitor looks at a landscape painting with a tiny Gondola in it. Close-up: Gondola in the painting. The next painting, a sunset, has Gondola in it too; the visitor sweats. Last panel: the visitor turns around and the real Gondola is standing right behind him."
+      "alt": "Four panels in a museum. A visitor looks at a landscape painting with a tiny Gondola in it. Close-up: Gondola in the painting. The next painting, a sunset, has Gondola in it too; the visitor sweats. Last panel: the visitor turns around and the real Gondola is standing right behind him.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 33405,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/14_gallery.webp"
     },
     {
       "file": "15_take_profit.png",
       "title": "he can't take anything.",
-      "alt": "Four panels. The chart is green: +60%. A guy asks Gondola: aren't you gonna take profit? Gondola just looks at him. Caption: he can't take anything."
+      "alt": "Four panels. The chart is green: +60%. A guy asks Gondola: aren't you gonna take profit? Gondola just looks at him. Caption: he can't take anything.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 38423,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/15_take_profit.webp"
     },
     {
       "file": "16_gm.png",
       "title": "it caught on.",
-      "alt": "Four panels at sunrise. A guy waves at Gondola: gm! Gondola answers with an empty speech bubble. The guy stands there, confused. The next morning a whole row of people greet each other with empty bubbles. Caption: it caught on."
+      "alt": "Four panels at sunrise. A guy waves at Gondola: gm! Gondola answers with an empty speech bubble. The guy stands there, confused. The next morning a whole row of people greet each other with empty bubbles. Caption: it caught on.",
+      "w": 1080,
+      "h": 1114,
+      "bytes": 33239,
+      "tw": 291,
+      "th": 300,
+      "thumb": "thumbs/16_gm.webp"
     }
   ],
   "pulled": [

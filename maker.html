@@ -4,41 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffee">
-  <title>maker / gondola.</title>
+  <title>/gondola/ - maker</title>
   <meta name="description" content="make a gondola. pick a place, put him in it, say almost nothing. save it. $GONDOLA">
-  <meta property="og:title" content="maker / gondola.">
+  <link rel="canonical" href="https://gondola.locker/maker.html">
+  <meta property="og:title" content="/gondola/ - maker">
   <meta property="og:description" content="make a gondola. pick a place, put him in it, say almost nothing. save it. $GONDOLA">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="gondola.">
+  <meta property="og:url" content="https://gondola.locker/maker.html">
+  <meta property="og:site_name" content="/gondola/">
   <meta property="og:image" content="https://gondola.locker/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="gondola standing in a field. no hands.">
+  <meta property="og:image:alt" content="gondola standing in a field. he has no hands. he can't sell.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="maker / gondola.">
+  <meta name="twitter:site" content="@GondolaLocker">
+  <meta name="twitter:title" content="/gondola/ - maker">
   <meta name="twitter:description" content="make a gondola. pick a place, put him in it, say almost nothing. save it. $GONDOLA">
   <meta name="twitter:image" content="https://gondola.locker/assets/og.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/kit/favicon-32.png">
   <link rel="icon" href="assets/kit/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/kit/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/board/banners/01.png" as="image">
   <link rel="stylesheet" href="style.css">
   <script src="config.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="board.js" defer></script>
   <script src="maker.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">skip</a>
-  <nav class="boardlist" aria-label="main">
-    <span>[ <a href="./">gondola</a> / <a href="memes.html">memes</a> / <a href="comics.html">comics</a> / <a href="watch.html">watch</a> / <a href="stickers.html">stickers</a> / <a href="maker.html" aria-current="page">maker</a> / <a href="cult.html">cult</a> / <a href="article.html">article</a> / <a href="kit.html">kit</a> ]</span>
+  <a class="skip" href="#main">skip to the posts</a>
+  <nav class="boardlist" id="top" aria-label="boards">
+    <span>[ <a href="./" title="/gondola/ - gondola">gondola</a> / <a href="memes.html" title="/gondola/ - memes">memes</a> / <a href="comics.html" title="/gondola/ - comics">comics</a> / <a href="watch.html" title="/gondola/ - watch">watch</a> / <a href="stickers.html" title="/gondola/ - stickers">stickers</a> / <a href="maker.html" aria-current="page" title="/gondola/ - maker">maker</a> / <a href="cult.html" title="/gondola/ - cult">cult</a> / <a href="article.html" title="/gondola/ - article">article</a> / <a href="kit.html" title="/gondola/ - kit">kit</a> ]</span>
     <span>[ <a data-link="pump" data-label="buy" data-soon="buy (soon)" rel="noopener" target="_blank">buy (soon)</a> / <a data-link="x" data-label="x" data-soon="x (soon)" rel="noopener" target="_blank">x (soon)</a> ]</span>
   </nav>
+  <header class="board-header">
+    <a class="banner" href="./" title="/gondola/"><img data-banner src="assets/board/banners/01.png" width="300" height="100" alt="/gondola/ banner, painted in ms paint"></a>
+    <h1 class="board-title">/gondola/ - maker</h1>
+    <p class="board-sub">pick a place. put him in it. say almost nothing.</p>
+  </header>
+  <hr>
+  <div class="navlinks"><span class="brackets"><a href="./">return</a></span> <span class="brackets"><a href="memes.html">catalog</a></span> <span class="brackets"><a href="#bottom">bottom</a></span></div>
+  <hr>
   <main id="main">
-    <header class="page-head">
-      <img src="assets/sprites/stand.png" width="635" height="664" alt="">
-      <h1 class="board-title">/gondola/ - maker</h1>
-      <p>pick a place. put him in it. say almost nothing.</p>
-    </header>
     <section class="maker" aria-label="gondola maker">
       <div class="maker-stage"><canvas data-maker-canvas width="800" height="800" aria-label="your gondola picture. drag things to move them."></canvas></div>
       <div class="maker-panel">
@@ -56,17 +64,31 @@
           <button type="button" data-tool="remove" disabled>remove</button>
         </div>
         <h2>3. words. or none.</h2>
-        <label class="field">top <input type="text" data-caption="top" maxlength="80" autocomplete="off"></label>
-        <label class="field">bottom <input type="text" data-caption="bottom" maxlength="80" autocomplete="off"></label>
-        <label class="field">ink <select data-ink><option value="#000000">black</option><option value="#ffffff">white</option><option value="#ed1c24">red</option></select></label>
-        <p class="maker-save"><button type="button" class="btn" data-save>save png</button> <button type="button" class="btn btn-quiet" data-clear>start over</button></p>
+        <label class="field"><span class="postblock">top</span><input type="text" data-caption="top" maxlength="80" autocomplete="off"></label>
+        <label class="field"><span class="postblock">bottom</span><input type="text" data-caption="bottom" maxlength="80" autocomplete="off"></label>
+        <label class="field"><span class="postblock">ink</span><select data-ink><option value="#000000">black</option><option value="#ffffff">white</option><option value="#ed1c24">red</option></select></label>
+        <p class="maker-save"><button type="button" data-save>save png</button> <button type="button" data-clear>start over</button></p>
       </div>
     </section>
+    <dialog class="captcha" data-captcha aria-label="are you gondola?">
+      <div class="captcha-head"><p>before you save:</p><strong>are you gondola?</strong></div>
+      <div class="captcha-body">
+        <label><input type="checkbox"><span class="captcha-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 10.5l4.5 4.5L17 5" fill="none" stroke="#1e9e3e" stroke-width="3"/></svg></span>i have no hands</label>
+        <img src="assets/sprites/tiny.png" width="71" height="74" alt="">
+      </div>
+      <div class="captcha-foot"><span data-captcha-status aria-live="polite"></span><button type="button" data-captcha-cancel>i have hands</button></div>
+    </dialog>
   </main>
+  <hr>
+  <div class="navlinks" id="bottom"><span class="brackets"><a href="./">return</a></span> <span class="brackets"><a href="memes.html">catalog</a></span> <span class="brackets"><a href="#top">top</a></span></div>
+  <nav class="boardlist" aria-label="boards">
+    <span>[ <a href="./" title="/gondola/ - gondola">gondola</a> / <a href="memes.html" title="/gondola/ - memes">memes</a> / <a href="comics.html" title="/gondola/ - comics">comics</a> / <a href="watch.html" title="/gondola/ - watch">watch</a> / <a href="stickers.html" title="/gondola/ - stickers">stickers</a> / <a href="maker.html" aria-current="page" title="/gondola/ - maker">maker</a> / <a href="cult.html" title="/gondola/ - cult">cult</a> / <a href="article.html" title="/gondola/ - article">article</a> / <a href="kit.html" title="/gondola/ - kit">kit</a> ]</span>
+    <span>[ <a data-link="pump" data-label="buy" data-soon="buy (soon)" rel="noopener" target="_blank">buy (soon)</a> / <a data-link="x" data-label="x" data-soon="x (soon)" rel="noopener" target="_blank">x (soon)</a> ]</span>
+  </nav>
   <footer class="footer">
     <p class="creed">gondola was not a mistake.</p>
     <p>$GONDOLA is a meme coin. no promises, no roadmap, nothing to expect. each lock unlocks 4 years after it was made, back to the wallet that made it. anyone who buys can sell whenever they want. not financial advice.</p>
-    <p class="footer-links">[ <a href="./">gondola</a> / <a href="memes.html">memes</a> / <a href="comics.html">comics</a> / <a href="watch.html">watch</a> / <a href="stickers.html">stickers</a> / <a href="maker.html">maker</a> / <a href="cult.html">cult</a> / <a href="article.html">article</a> / <a href="kit.html">kit</a> ]</p>
+    <p>gondola was first drawn by an anon on ylilauta /int/ in 2015. he isn't ours. we just watch him.</p>
   </footer>
 </body>
 </html>

@@ -218,7 +218,7 @@
     draw();
   });
 
-  document.querySelector('[data-save]').addEventListener('click', async () => {
+  async function save() {
     await draw(false);
     canvas.toBlob((blob) => {
       const link = document.createElement('a');
@@ -228,7 +228,27 @@
       setTimeout(() => URL.revokeObjectURL(link.href), 2000);
       draw();
     }, 'image/png');
+  }
+
+  // the captcha asks one question. ticking it is the answer; the picture saves a moment later.
+  const captcha = document.querySelector('[data-captcha]');
+  const human = captcha && captcha.querySelector('input[type="checkbox"]');
+  const status = captcha && captcha.querySelector('[data-captcha-status]');
+  document.querySelector('[data-save]').addEventListener('click', () => {
+    if (!captcha || typeof captcha.showModal !== 'function') return save();
+    human.checked = false;
+    status.textContent = '';
+    captcha.showModal();
   });
+  human?.addEventListener('change', () => {
+    if (!human.checked) return;
+    status.textContent = 'verified. no hands.';
+    setTimeout(() => {
+      captcha.close();
+      save();
+    }, 650);
+  });
+  captcha?.querySelector('[data-captcha-cancel]')?.addEventListener('click', () => captcha.close());
 
   add('sprites/stand', SIZE / 2, 470, 470).then(() => {
     state.selected = null;

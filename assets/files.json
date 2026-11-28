@@ -1,0 +1,677 @@
+{
+ "assets/board/banners/01.png": {
+  "w": 600,
+  "h": 200,
+  "bytes": 6103
+ },
+ "assets/board/banners/02.png": {
+  "w": 600,
+  "h": 200,
+  "bytes": 5190
+ },
+ "assets/board/banners/03.png": {
+  "w": 600,
+  "h": 200,
+  "bytes": 4555
+ },
+ "assets/board/banners/04.png": {
+  "w": 600,
+  "h": 200,
+  "bytes": 4482
+ },
+ "assets/board/banners/05.png": {
+  "w": 600,
+  "h": 200,
+  "bytes": 4117
+ },
+ "assets/board/banners/06.png": {
+  "w": 600,
+  "h": 200,
+  "bytes": 2237
+ },
+ "assets/board/chart.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 11122
+ },
+ "assets/board/closed.png": {
+  "w": 16,
+  "h": 16,
+  "bytes": 153
+ },
+ "assets/board/locks.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 10108
+ },
+ "assets/board/op.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 10778
+ },
+ "assets/board/sticky.png": {
+  "w": 16,
+  "h": 16,
+  "bytes": 158
+ },
+ "assets/board/sunset.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 7590
+ },
+ "assets/kit/apple-touch-icon.png": {
+  "w": 180,
+  "h": 180,
+  "bytes": 1696
+ },
+ "assets/kit/banner-1500x500.png": {
+  "w": 1500,
+  "h": 500,
+  "bytes": 12419
+ },
+ "assets/kit/empty-quote.png": {
+  "w": 440,
+  "h": 150,
+  "bytes": 1556
+ },
+ "assets/kit/favicon-32.png": {
+  "w": 32,
+  "h": 32,
+  "bytes": 268
+ },
+ "assets/kit/favicon-64.png": {
+  "w": 64,
+  "h": 64,
+  "bytes": 591
+ },
+ "assets/kit/icon-512.png": {
+  "w": 512,
+  "h": 512,
+  "bytes": 5731
+ },
+ "assets/kit/logo.png": {
+  "w": 949,
+  "h": 403,
+  "bytes": 13689
+ },
+ "assets/kit/pfp-blue.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 10020
+ },
+ "assets/kit/pfp.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 10024
+ },
+ "assets/props/campfire.png": {
+  "w": 234,
+  "h": 325,
+  "bytes": 3214
+ },
+ "assets/props/chair.png": {
+  "w": 267,
+  "h": 500,
+  "bytes": 3730
+ },
+ "assets/props/mug-table.png": {
+  "w": 265,
+  "h": 442,
+  "bytes": 3476
+ },
+ "assets/props/padlock.png": {
+  "w": 215,
+  "h": 270,
+  "bytes": 2866
+ },
+ "assets/props/penny-farthing.png": {
+  "w": 511,
+  "h": 416,
+  "bytes": 13317
+ },
+ "assets/props/phone-sell.png": {
+  "w": 201,
+  "h": 375,
+  "bytes": 3950
+ },
+ "assets/props/toilet.png": {
+  "w": 396,
+  "h": 449,
+  "bytes": 4379
+ },
+ "assets/sprites/behind-white.png": {
+  "w": 636,
+  "h": 666,
+  "bytes": 7875
+ },
+ "assets/sprites/behind.png": {
+  "w": 636,
+  "h": 666,
+  "bytes": 8247
+ },
+ "assets/sprites/sit-front-white.png": {
+  "w": 792,
+  "h": 433,
+  "bytes": 7268
+ },
+ "assets/sprites/sit-front.png": {
+  "w": 792,
+  "h": 433,
+  "bytes": 7483
+ },
+ "assets/sprites/sit-white.png": {
+  "w": 609,
+  "h": 432,
+  "bytes": 7266
+ },
+ "assets/sprites/sit.png": {
+  "w": 609,
+  "h": 432,
+  "bytes": 7412
+ },
+ "assets/sprites/stand-white.png": {
+  "w": 635,
+  "h": 664,
+  "bytes": 8424
+ },
+ "assets/sprites/stand.png": {
+  "w": 635,
+  "h": 664,
+  "bytes": 8836
+ },
+ "assets/sprites/tiny-white.png": {
+  "w": 71,
+  "h": 74,
+  "bytes": 571
+ },
+ "assets/sprites/tiny.png": {
+  "w": 71,
+  "h": 74,
+  "bytes": 581
+ },
+ "assets/sprites/walk-white.png": {
+  "w": 557,
+  "h": 663,
+  "bytes": 8744
+ },
+ "assets/sprites/walk.png": {
+  "w": 557,
+  "h": 663,
+  "bytes": 8967
+ },
+ "assets/scene/chart-green.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 9683
+ },
+ "assets/scene/chart-red.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 9936
+ },
+ "assets/scene/night-campfire.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 8251
+ },
+ "assets/scene/sky-grass.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 8117
+ },
+ "assets/scene/sunset.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 6849
+ },
+ "assets/scene/white.png": {
+  "w": 800,
+  "h": 800,
+  "bytes": 3686
+ },
+ "assets/article/cover.png": {
+  "w": 1500,
+  "h": 600,
+  "bytes": 25928
+ },
+ "assets/article/fig/01_flow.png": {
+  "w": 1600,
+  "h": 900,
+  "bytes": 32582
+ },
+ "assets/article/fig/02_check.png": {
+  "w": 1600,
+  "h": 1060,
+  "bytes": 45393
+ },
+ "assets/article/fig/03_words.png": {
+  "w": 1600,
+  "h": 920,
+  "bytes": 52905
+ },
+ "assets/memes/01-red-chart-no-hands.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 21109
+ },
+ "assets/memes/02-down-30-watched.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 25514
+ },
+ "assets/memes/03-green-he-watched.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 22596
+ },
+ "assets/memes/04-laptop-green.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 23749
+ },
+ "assets/memes/05-sell-button-phone.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 25828
+ },
+ "assets/memes/06-phone-in-grass.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 21476
+ },
+ "assets/memes/07-everyone-had-hands.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 43734
+ },
+ "assets/memes/08-everyone-ran.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 47431
+ },
+ "assets/memes/09-bag-1.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 24134
+ },
+ "assets/memes/10-bag-2-beach.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 25743
+ },
+ "assets/memes/11-cant-be-canceled.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 31501
+ },
+ "assets/memes/12-check-it-yourself.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 31630
+ },
+ "assets/memes/13-sunset-empty.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 15481
+ },
+ "assets/memes/14-hill-sunset-sit.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 22735
+ },
+ "assets/memes/15-campfire-sit.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 18297
+ },
+ "assets/memes/16-field-quiet.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 23411
+ },
+ "assets/memes/17-liquidation-desk.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 26900
+ },
+ "assets/memes/18-rain-umbrella.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 38512
+ },
+ "assets/memes/19-mountain-top.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 22094
+ },
+ "assets/memes/21-you-have-hands.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 27747
+ },
+ "assets/memes/22-button-all-week.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 19913
+ },
+ "assets/memes/23-empty-quote.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 14269
+ },
+ "assets/memes/24-empty-quote-blue.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 20471
+ },
+ "assets/memes/25-not-a-mistake-museum.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 24022
+ },
+ "assets/memes/26-not-a-mistake-field.png": {
+  "w": 1200,
+  "h": 675,
+  "bytes": 16507
+ },
+ "assets/memes/27-hands-for-sale.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 27322
+ },
+ "assets/memes/28-how-to-sell-book.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 26201
+ },
+ "assets/memes/29-starry-night.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 40527
+ },
+ "assets/memes/30-the-scream.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 46584
+ },
+ "assets/memes/31-sea-of-fog.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 23781
+ },
+ "assets/memes/32-this-is-fine.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 35591
+ },
+ "assets/memes/33-toilet-phone.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 30904
+ },
+ "assets/memes/34-penny-farthing.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 33237
+ },
+ "assets/memes/35-four-panel.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 34251
+ },
+ "assets/memes/36-every-one-needs-hands.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 30653
+ },
+ "assets/memes/37-the-armless.png": {
+  "w": 1080,
+  "h": 1080,
+  "bytes": 25578
+ },
+ "assets/memes/38-wide-walk-red.png": {
+  "w": 1200,
+  "h": 675,
+  "bytes": 21161
+ },
+ "assets/memes/39-wide-rooftop-dusk.png": {
+  "w": 1200,
+  "h": 675,
+  "bytes": 16516
+ },
+ "assets/memes/40-wide-gm.png": {
+  "w": 1200,
+  "h": 675,
+  "bytes": 13421
+ },
+ "assets/comics/01_still_standing.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 40375
+ },
+ "assets/comics/02_he_had_hands.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 42386
+ },
+ "assets/comics/03_sell_button.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 34023
+ },
+ "assets/comics/04_therapy.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 37556
+ },
+ "assets/comics/05_origin.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 36592
+ },
+ "assets/comics/06_the_lock.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 32834
+ },
+ "assets/comics/07_party.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 37507
+ },
+ "assets/comics/08_wen.png": {
+  "w": 1080,
+  "h": 1242,
+  "bytes": 34669
+ },
+ "assets/comics/09_hands_up.png": {
+  "w": 1080,
+  "h": 1020,
+  "bytes": 33483
+ },
+ "assets/comics/10_four_years.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 36711
+ },
+ "assets/comics/11_campfire.png": {
+  "w": 1080,
+  "h": 1362,
+  "bytes": 33811
+ },
+ "assets/comics/12_what_does_it_do.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 40444
+ },
+ "assets/comics/13_sellers_anonymous.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 34832
+ },
+ "assets/comics/14_gallery.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 33405
+ },
+ "assets/comics/15_take_profit.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 38423
+ },
+ "assets/comics/16_gm.png": {
+  "w": 1080,
+  "h": 1114,
+  "bytes": 33239
+ },
+ "assets/gifs/01_walk_in.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 82548
+ },
+ "assets/gifs/02_slow_blink.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 89979
+ },
+ "assets/gifs/03_red_candles.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 212273
+ },
+ "assets/gifs/04_sell_button.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 184489
+ },
+ "assets/gifs/05_sunset.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 147285
+ },
+ "assets/gifs/06_campfire.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 91947
+ },
+ "assets/gifs/07_walk_out.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 58283
+ },
+ "assets/gifs/08_wind.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 203320
+ },
+ "assets/gifs/09_rain.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 247705
+ },
+ "assets/gifs/10_snowdola.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 308215
+ },
+ "assets/gifs/11_green_candles.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 148063
+ },
+ "assets/gifs/12_padlock.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 127900
+ },
+ "assets/gifs/13_empty_quote.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 93582
+ },
+ "assets/gifs/14_crowd_running.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 622068
+ },
+ "assets/gifs/15_sunrise.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 69454
+ },
+ "assets/gifs/16_stars.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 63780
+ },
+ "assets/gifs/17_notifications.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 244056
+ },
+ "assets/gifs/18_sideways.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 124240
+ },
+ "assets/gifs/19_had_hands.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 136929
+ },
+ "assets/gifs/20_push_in.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 147403
+ },
+ "assets/gifs/21_painting.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 44752
+ },
+ "assets/gifs/22_not_a_mistake.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 126111
+ },
+ "assets/gifs/23_you_have_hands.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 112896
+ },
+ "assets/gifs/24_fud.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 144080
+ },
+ "assets/gifs/25_time_passes.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 164538
+ },
+ "assets/gifs/26_elevator.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 120147
+ },
+ "assets/gifs/27_green_rocket.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 204249
+ },
+ "assets/gifs/28_armless.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 130171
+ },
+ "assets/gifs/29_lock_stack.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 223173
+ },
+ "assets/gifs/30_nod.gif": {
+  "w": 480,
+  "h": 480,
+  "bytes": 72283
+ }
+}

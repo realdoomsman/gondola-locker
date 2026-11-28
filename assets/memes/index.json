@@ -8,7 +8,13 @@
         "red-chart",
         "no-hands",
         "standing"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 21109,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/01-red-chart-no-hands.webp"
     },
     {
       "file": "02-down-30-watched.png",
@@ -18,7 +24,13 @@
         "red-chart",
         "watching",
         "behind"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 25514,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/02-down-30-watched.webp"
     },
     {
       "file": "03-green-he-watched.png",
@@ -28,7 +40,13 @@
         "green-chart",
         "watching",
         "behind"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 22596,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/03-green-he-watched.webp"
     },
     {
       "file": "04-laptop-green.png",
@@ -39,7 +57,13 @@
         "no-hands",
         "sitting",
         "desk"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 23749,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/04-laptop-green.webp"
     },
     {
       "file": "05-sell-button-phone.png",
@@ -49,7 +73,13 @@
         "sell-button",
         "phone",
         "canon-line"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 25828,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/05-sell-button-phone.webp"
     },
     {
       "file": "06-phone-in-grass.png",
@@ -60,7 +90,13 @@
         "phone",
         "night",
         "empty-quote"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 21476,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/06-phone-in-grass.webp"
     },
     {
       "file": "07-everyone-had-hands.png",
@@ -71,7 +107,13 @@
         "panic",
         "hands",
         "red-chart"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 43734,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/07-everyone-had-hands.webp"
     },
     {
       "file": "08-everyone-ran.png",
@@ -81,7 +123,13 @@
         "crowd",
         "panic",
         "red-candle"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 47431,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/08-everyone-ran.webp"
     },
     {
       "file": "09-bag-1.png",
@@ -91,7 +139,13 @@
         "lock-receipt",
         "padlock",
         "no-hands"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 24134,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/09-bag-1.webp"
     },
     {
       "file": "10-bag-2-beach.png",
@@ -102,7 +156,13 @@
         "padlock",
         "sunset",
         "sitting"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 25743,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/10-bag-2-beach.webp"
     },
     {
       "file": "11-cant-be-canceled.png",
@@ -112,7 +172,13 @@
         "lock-receipt",
         "padlock",
         "chain"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 31501,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/11-cant-be-canceled.webp"
     },
     {
       "file": "12-check-it-yourself.png",
@@ -123,7 +189,13 @@
         "streamflow",
         "monitor",
         "behind"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 31630,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/12-check-it-yourself.webp"
     },
     {
       "file": "13-sunset-empty.png",
@@ -134,7 +206,13 @@
         "watching",
         "behind",
         "empty-quote"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 15481,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/13-sunset-empty.webp"
     },
     {
       "file": "14-hill-sunset-sit.png",
@@ -144,7 +222,13 @@
         "sunset",
         "sitting",
         "watching"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 22735,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/14-hill-sunset-sit.webp"
     },
     {
       "file": "15-campfire-sit.png",
@@ -155,7 +239,13 @@
         "night",
         "sitting",
         "empty-quote"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 18297,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/15-campfire-sit.webp"
     },
     {
       "file": "16-field-quiet.png",
@@ -165,7 +255,13 @@
         "field",
         "day",
         "standing"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 23411,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/16-field-quiet.webp"
     },
     {
       "file": "17-liquidation-desk.png",
@@ -175,7 +271,13 @@
         "liquidation",
         "office",
         "walking"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 26900,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/17-liquidation-desk.webp"
     },
     {
       "file": "18-rain-umbrella.png",
@@ -185,7 +287,13 @@
         "rain",
         "city",
         "standing"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 38512,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/18-rain-umbrella.webp"
     },
     {
       "file": "19-mountain-top.png",
@@ -195,7 +303,13 @@
         "mountain",
         "green-chart",
         "tiny"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 22094,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/19-mountain-top.webp"
     },
     {
       "file": "21-you-have-hands.png",
@@ -205,7 +319,13 @@
         "hands",
         "canon-line",
         "comparison"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 27747,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/21-you-have-hands.webp"
     },
     {
       "file": "22-button-all-week.png",
@@ -214,7 +334,13 @@
       "tags": [
         "sell-button",
         "standing"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 19913,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/22-button-all-week.webp"
     },
     {
       "file": "23-empty-quote.png",
@@ -224,7 +350,13 @@
         "empty-quote",
         "canon",
         "standing"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 14269,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/23-empty-quote.webp"
     },
     {
       "file": "24-empty-quote-blue.png",
@@ -233,7 +365,13 @@
       "tags": [
         "empty-quote",
         "close-up"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 20471,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/24-empty-quote-blue.webp"
     },
     {
       "file": "25-not-a-mistake-museum.png",
@@ -244,7 +382,13 @@
         "museum",
         "painting",
         "behind"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 24022,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/25-not-a-mistake-museum.webp"
     },
     {
       "file": "26-not-a-mistake-field.png",
@@ -255,7 +399,13 @@
         "walking",
         "field",
         "wide"
-      ]
+      ],
+      "w": 1200,
+      "h": 675,
+      "bytes": 16507,
+      "tw": 300,
+      "th": 169,
+      "thumb": "thumbs/26-not-a-mistake-field.webp"
     },
     {
       "file": "27-hands-for-sale.png",
@@ -265,7 +415,13 @@
         "hands",
         "market",
         "no-hands"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 27322,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/27-hands-for-sale.webp"
     },
     {
       "file": "28-how-to-sell-book.png",
@@ -275,7 +431,13 @@
         "book",
         "sell",
         "sitting"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 26201,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/28-how-to-sell-book.webp"
     },
     {
       "file": "29-starry-night.png",
@@ -285,7 +447,13 @@
         "painting",
         "behind",
         "empty-quote"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 40527,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/29-starry-night.webp"
     },
     {
       "file": "30-the-scream.png",
@@ -295,7 +463,13 @@
         "painting",
         "panic",
         "hands"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 46584,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/30-the-scream.webp"
     },
     {
       "file": "31-sea-of-fog.png",
@@ -306,7 +480,13 @@
         "mountain",
         "behind",
         "cult"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 23781,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/31-sea-of-fog.webp"
     },
     {
       "file": "32-this-is-fine.png",
@@ -317,7 +497,13 @@
         "red-chart",
         "sitting",
         "empty-quote"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 35591,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/32-this-is-fine.webp"
     },
     {
       "file": "33-toilet-phone.png",
@@ -328,7 +514,13 @@
         "phone",
         "red-chart",
         "sitting"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 30904,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/33-toilet-phone.webp"
     },
     {
       "file": "34-penny-farthing.png",
@@ -338,7 +530,13 @@
         "penny-farthing",
         "riding",
         "red-chart"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 33237,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/34-penny-farthing.webp"
     },
     {
       "file": "35-four-panel.png",
@@ -349,7 +547,13 @@
         "red-chart",
         "green-chart",
         "empty-quote"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 34251,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/35-four-panel.webp"
     },
     {
       "file": "36-every-one-needs-hands.png",
@@ -358,7 +562,13 @@
       "tags": [
         "hands",
         "narrative"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 30653,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/36-every-one-needs-hands.webp"
     },
     {
       "file": "37-the-armless.png",
@@ -369,7 +579,13 @@
         "armless",
         "sunset",
         "behind"
-      ]
+      ],
+      "w": 1080,
+      "h": 1080,
+      "bytes": 25578,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/37-the-armless.webp"
     },
     {
       "file": "38-wide-walk-red.png",
@@ -379,7 +595,13 @@
         "red-chart",
         "walking",
         "wide"
-      ]
+      ],
+      "w": 1200,
+      "h": 675,
+      "bytes": 21161,
+      "tw": 300,
+      "th": 169,
+      "thumb": "thumbs/38-wide-walk-red.webp"
     },
     {
       "file": "39-wide-rooftop-dusk.png",
@@ -391,7 +613,13 @@
         "sitting",
         "wide",
         "empty-quote"
-      ]
+      ],
+      "w": 1200,
+      "h": 675,
+      "bytes": 16516,
+      "tw": 300,
+      "th": 169,
+      "thumb": "thumbs/39-wide-rooftop-dusk.webp"
     },
     {
       "file": "40-wide-gm.png",
@@ -402,7 +630,13 @@
         "empty-quote",
         "cult",
         "wide"
-      ]
+      ],
+      "w": 1200,
+      "h": 675,
+      "bytes": 13421,
+      "tw": 300,
+      "th": 169,
+      "thumb": "thumbs/40-wide-gm.webp"
     }
   ],
   "pulled": [

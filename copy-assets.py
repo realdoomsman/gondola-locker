@@ -2,23 +2,28 @@
 
 python copy-assets.py
 
-- brand/paint -> assets/kit, sprites, props, scene (+ wide scenes, og.png, apple-touch-icon).
+- brand/paint -> assets/kit, sprites, props, scene (+ apple-touch-icon, icon-512).
   Missing paint files fall back to brand/ref/gondola-original.png; a rerun swaps the real art in.
+- board art drawn with brand/paint/make.py (seeded, so reruns are identical): assets/board/banners/*.png
+  (600x200, shown at 300x100 like an imageboard banner), the thread's post images (assets/board/*.png),
+  assets/og.png and assets/kit/empty-quote.png. If make.py can't run, the previous files stay.
 - content folders (memes, comics, replies, stickers, kit, gifs, videos) -> assets/<name>/ + assets/<name>/index.json
   ({"items": [...]}, manifest order; kit lands in assets/kit-pack). Uses <folder>/manifest.json or
   <folder>/<name>.json when present (bare array, or an object holding one list), copying every media file an
   item names; otherwise lists the folder's media files (videos: <x>-wide.mp4 pairs with <x>.mp4, posters are
   <x>.jpg/png or <x>-poster.jpg/png). Empty or missing folders give {"items": []}. Images dropped by hand into
   an assets folder (e.g. assets/memes/) are kept across reruns and listed after the pulled ones.
+  Every item gets w/h/bytes of its picture and a webp thumbnail (<folder>/thumbs/) for the catalog.
+- the brand kit (pfps, banner, logo, sprites, props, backgrounds, icons) -> assets/brand.json, same shape.
+- assets/files.json: w/h/bytes for the images posts show, so "File: x.png (12 KB, 800x800)" lines are true.
 - article/article.md (+ its images) -> assets/article/; the public sections of x/cult-playbook.md (the words,
-  the rituals, rules) -> assets/text/. assets/kit/empty-quote.png is drawn with brand/paint/make.py empty_quote.
+  the rituals, rules) -> assets/text/.
 - SITE_URL in config.js (when set): sitemap.xml, robots.txt Sitemap line, absolute og/twitter image urls.
 """
 from pathlib import Path, PurePosixPath
 from shutil import copy2, rmtree
 from importlib.util import module_from_spec, spec_from_file_location
 import json
-import random
 import re
 from PIL import Image
 
@@ -32,6 +37,7 @@ IMAGES = {'.png', '.jpg', '.jpeg', '.gif', '.webp'}
 MOTION = {'.mp4', '.webm', '.gif'}
 MEDIA = IMAGES | MOTION
 SKIP = re.compile(r'^(contact[-_]sheet|manifest|sheet)', re.I)
+THUMB = 300  # px, longest side; the catalog shows them at 150
 
 KIT = ['pfp.png', 'pfp-blue.png', 'logo.png', 'banner-1500x500.png',
        'favicon-32.png', 'favicon-64.png', 'favicon.ico']
@@ -50,6 +56,52 @@ CONTENT = {
 }
 POSTERS = ('.png', '.jpg', '.jpeg', '.webp')
 
+# the brand kit, in page order: (file under assets/, tag, title, alt, white-background twin or '')
+BRAND = [
+    ('kit/pfp.png', 'pfp', 'the pfp.', 'gondola standing on white. the pfp.', ''),
+    ('kit/pfp-blue.png', 'pfp', 'the pfp, blue.', 'gondola standing on ms paint blue.', ''),
+    ('kit/banner-1500x500.png', 'banner', 'x banner.', 'gondola on a hill at sunset, watching the sea.', ''),
+    ('kit/logo.png', 'banner', 'the logo.', 'the word gondola, drawn in brown with a mouse.', ''),
+    ('sprites/stand.png', 'sprite', 'standing.', 'gondola standing there.', 'sprites/stand-white.png'),
+    ('sprites/walk.png', 'sprite', 'walking.', 'gondola walking into the scene.', 'sprites/walk-white.png'),
+    ('sprites/sit.png', 'sprite', 'sitting.', 'gondola sitting, side view.', 'sprites/sit-white.png'),
+    ('sprites/sit-front.png', 'sprite', 'sitting, front.', 'gondola sitting, facing you.', 'sprites/sit-front-white.png'),
+    ('sprites/behind.png', 'sprite', 'from behind.', 'gondola from behind, watching something.', 'sprites/behind-white.png'),
+    ('sprites/tiny.png', 'sprite', 'tiny, far away.', 'a tiny gondola in the distance.', 'sprites/tiny-white.png'),
+    ('props/padlock.png', 'prop', 'padlock.', 'a yellow padlock.', ''),
+    ('props/phone-sell.png', 'prop', 'phone with a sell button.', 'a phone, red chart, big red sell button.', ''),
+    ('props/campfire.png', 'prop', 'campfire.', 'a small campfire.', ''),
+    ('props/chair.png', 'prop', 'chair.', 'a wooden chair.', ''),
+    ('props/mug-table.png', 'prop', 'mug on a table.', 'a steaming mug on a little table.', ''),
+    ('props/penny-farthing.png', 'prop', 'penny-farthing.', 'an old penny-farthing bicycle.', ''),
+    ('props/toilet.png', 'prop', 'toilet.', 'a toilet and a roll of paper.', ''),
+    ('scene/sky-grass.png', 'scene', 'sky and grass.', 'blue sky, sun, clouds, green grass.', ''),
+    ('scene/sunset.png', 'scene', 'sunset.', 'striped ms paint sunset over the sea.', ''),
+    ('scene/night-campfire.png', 'scene', 'night.', 'night sky, moon, a campfire.', ''),
+    ('scene/chart-red.png', 'scene', 'red chart.', 'a red chart going down, on a wall.', ''),
+    ('scene/chart-green.png', 'scene', 'green chart.', 'a green chart going up, on a wall.', ''),
+    ('scene/white.png', 'scene', 'blank.', 'a blank white canvas.', ''),
+    ('kit/empty-quote.png', 'icon', 'his only quote.', 'the empty quote, drawn.', ''),
+    ('kit/favicon-64.png', 'icon', 'favicon 64.', "gondola's face, pixel icon.", ''),
+    ('kit/favicon-32.png', 'icon', 'favicon 32.', "gondola's face, tiny pixel icon.", ''),
+]
+
+# 16x16 board icons: K ink, R red, W white, G grey, Y gold, D dark grey, . clear
+ICONS = {
+    'sticky': [
+        '................', '......KKKK......', '.....KRRRRK.....', '....KRWRRRRK....',
+        '....KRRRRRRK....', '....KRRRRRRK....', '.....KRRRRK.....', '......KKKK......',
+        '.......KK.......', '.......GD.......', '.......GD.......', '.......GD.......',
+        '.......GD.......', '........D.......', '........D.......', '................'],
+    'closed': [
+        '................', '.....KKKKKK.....', '....KGGGGGGK....', '...KGK....KGK...',
+        '...KGK....KGK...', '...KGK....KGK...', '..KKKKKKKKKKKK..', '..KYYYYYYYYYYK..',
+        '..KYYYYKKYYYYK..', '..KYYYYKKYYYYK..', '..KYYYYYKYYYYK..', '..KYYYYYKYYYYK..',
+        '..KYYYYYYYYYYK..', '..KYYYYYYYYYYK..', '..KKKKKKKKKKKK..', '................'],
+}
+PIXEL = {'K': (0, 0, 0, 255), 'R': (237, 28, 36, 255), 'W': (255, 255, 255, 255), 'G': (195, 195, 195, 255),
+         'Y': (255, 201, 14, 255), 'D': (127, 127, 127, 255), '.': (0, 0, 0, 0)}
+
 
 def place(source: Path, target: Path) -> str:
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -63,81 +115,103 @@ def place(source: Path, target: Path) -> str:
     return 'placeholder'
 
 
-def row_mode(image: Image.Image, y: int, xs: range) -> tuple:
-    counts = {}
-    for x in xs:
-        pixel = image.getpixel((x, y))
-        counts[pixel] = counts.get(pixel, 0) + 1
-    return max(counts, key=counts.get)
+def load_make():
+    spec = spec_from_file_location('gondola_make', PAINT / 'make.py')
+    make = module_from_spec(spec)
+    spec.loader.exec_module(make)
+    return make
 
 
-def widen(name: str, width: int = 2000, stars: bool = False, mirror: bool = False, shift: int = 0) -> None:
-    """Extend an 800x800 paint background sideways with each row's edge colour.
-    shift moves the painting off centre (negative = left)."""
-    source = PAINT / 'bg' / f'{name}.png'
-    if not source.exists():
-        return
-    image = Image.open(source).convert('RGB')
-    if mirror:
-        image = image.transpose(Image.FLIP_LEFT_RIGHT)
-    w, h = image.size
-    wide = Image.new('RGB', (width, h))
-    left = (width - w) // 2 + shift
-    right = left + w
-    for y in range(h):
-        lc = row_mode(image, y, range(0, 24))
-        rc = row_mode(image, y, range(w - 24, w))
-        for x in range(0, left):
-            wide.putpixel((x, y), lc)
-        for x in range(right, width):
-            wide.putpixel((x, y), rc)
-    wide.paste(image, (left, 0))
-    if stars:
-        sky = image.getpixel((5, 5))
-        rng = random.Random(name)
-        for _ in range(140):
-            x = rng.choice([rng.randrange(0, left), rng.randrange(right, width)])
-            y = rng.randrange(0, int(h * 0.62))
-            if wide.getpixel((x, y)) == sky:
-                wide.putpixel((x, y), (255, 255, 255) if rng.random() < 0.7 else (255, 242, 0))
-    wide.save(ASSETS / 'scene' / f'{name}-wide.png', optimize=True)
-
-
-def og_image() -> None:
-    bg = ASSETS / 'scene' / 'sky-grass-wide.png'
-    stand = ASSETS / 'sprites' / 'stand.png'
-    logo = ASSETS / 'kit' / 'logo.png'
-    if not (bg.exists() and stand.exists() and logo.exists()):
-        return
-    scene = Image.open(bg).convert('RGB')
-    crop_w = int(scene.height * 1200 / 630)
-    left = (scene.width - crop_w) // 2
-    canvas = scene.crop((left, 0, left + crop_w, scene.height)).resize((1200, 630), Image.NEAREST)
-    figure = Image.open(stand).convert('RGBA')
-    fh = 470
-    figure = figure.resize((round(figure.width * fh / figure.height), fh), Image.NEAREST)
-    canvas.paste(figure, (760, 630 - fh - 40), figure)
-    mark = Image.open(logo).convert('RGBA')
-    mw = 620
-    mark = mark.resize((mw, round(mark.height * mw / mark.width)), Image.NEAREST)
-    canvas.paste(mark, (70, 110), mark)
-    canvas.save(ASSETS / 'og.png', optimize=True)
-
-
-def empty_quote_mark() -> str:
-    """Gondola's ” ” as a drawn mark (the site shows it as an image, never a font glyph).
-    make.py is another agent's live file: if it can't run, keep the previous mark and say why."""
-    make_py = PAINT / 'make.py'
+def board_art() -> str:
+    """Banners, post pictures, og image and the drawn ” ”, all painted by make.py at their real size.
+    make.py is another agent's live file: if it can't run, keep the previous files and say why."""
     try:
-        spec = spec_from_file_location('gondola_make', make_py)
-        make = module_from_spec(spec)
-        spec.loader.exec_module(make)
-        m = make.Mouse((440, 150), seed=2015, transparent=True)
-        make.empty_quote(m, 220, 75, 120)
-        m.image.save(ASSETS / 'kit' / 'empty-quote.png', optimize=True)
+        mk = load_make()
+        board = ASSETS / 'board'
+        (board / 'banners').mkdir(parents=True, exist_ok=True)
+        stand, behind = mk.POSES['stand'], mk.POSES['behind']
+
+        def scene(size, seed, bg, draw, path):
+            m = mk.Mouse(size, seed)
+            ground = mk.BACKGROUNDS[bg](m)
+            draw(m, ground)
+            m.image.save(path, optimize=True)
+
+        banners = [
+            ('sky-grass', lambda m, g: (mk.gondola(m, 470, 186, 0.25, **stand),
+                                        mk.scrawl(m, '/gondola/', 34, 84, 26, halo=(mk.WHITE, 3)))),
+            ('sunset', lambda m, g: (mk.gondola(m, 440, 196, 0.24, **behind),
+                                     mk.scrawl(m, 'no hands.', 40, 30, 26, fill=mk.WHITE, halo=(mk.INK, 3)))),
+            ('night-campfire', lambda m, g: (mk.gondola(m, 300, 190, 0.22, **behind),
+                                             mk.scrawl(m, 'just watch.', 30, 36, 22, fill=mk.WHITE))),
+            ('chart-red', lambda m, g: (mk.gondola(m, 520, 198, 0.2, **stand),)),
+            ('chart-green', lambda m, g: (mk.gondola(m, 520, 198, 0.2, **stand),)),
+            ('white', lambda m, g: (mk.empty_quote(m, 230, 100, 70), mk.gondola(m, 470, 188, 0.24, **stand))),
+        ]
+        for i, (bg, draw) in enumerate(banners, 1):
+            scene((600, 200), 900 + i, bg, draw, board / 'banners' / f'{i:02d}.png')
+
+        posts = {
+            'op': ('sky-grass', lambda m, g: mk.gondola(m, 400, g + 20, 0.8, **stand)),
+            'chart': ('chart-red', lambda m, g: mk.gondola(m, 560, g + 4, 0.62, **stand)),
+            'locks': ('night-campfire', lambda m, g: (mk.gondola(m, 370, g + 30, 0.66, **behind),
+                                                     mk.padlock(m, 110, g + 70, 0.4))),
+            'sunset': ('sunset', lambda m, g: mk.gondola(m, 590, g + 40, 0.5, **behind)),
+        }
+        for i, (name, (bg, draw)) in enumerate(posts.items()):
+            scene((800, 800), 950 + i, bg, draw, board / f'{name}.png')
+
+        og = mk.Mouse((1200, 630), 990)
+        ground = mk.BACKGROUNDS['sky-grass'](og)
+        mk.gondola(og, 930, ground - 6, 0.72, **stand)
+        logo = Image.open(ASSETS / 'kit' / 'logo.png').convert('RGBA')
+        logo = logo.resize((600, round(logo.height * 600 / logo.width)), Image.NEAREST)
+        og.image.paste(logo, (70, 110), logo)
+        mk.scrawl(og, "he has no hands. he can't sell.", 80, 110 + logo.height + 20, 22, halo=(mk.WHITE, 3))
+        og.image.save(ASSETS / 'og.png', optimize=True)
+
+        quote = mk.Mouse((440, 150), seed=2015, transparent=True)
+        mk.empty_quote(quote, 220, 75, 120)
+        quote.image.save(ASSETS / 'kit' / 'empty-quote.png', optimize=True)
+
+        for name, rows in ICONS.items():
+            icon = Image.new('RGBA', (16, 16))
+            for y, row in enumerate(rows):
+                for x, ch in enumerate(row):
+                    icon.putpixel((x, y), PIXEL[ch])
+            icon.save(board / f'{name}.png')
         return 'drawn'
     except Exception as error:  # noqa: BLE001 - any failure in make.py must not stop the pull
         return f'kept previous ({type(error).__name__}: {error})'
+
+
+def describe(path: Path) -> dict:
+    with Image.open(path) as image:
+        return {'w': image.width, 'h': image.height, 'bytes': path.stat().st_size}
+
+
+def thumbnail(source: Path, target: Path) -> dict:
+    """A small webp of the first frame, longest side THUMB px; keeps transparency."""
+    with Image.open(source) as image:
+        frame = image.convert('RGBA')
+    frame.thumbnail((THUMB, THUMB), Image.LANCZOS)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if frame.getextrema()[3][0] == 255:
+        frame = frame.convert('RGB')
+    frame.save(target, 'WEBP', quality=82, method=6)
+    return {'tw': frame.width, 'th': frame.height}
+
+
+def annotate(item: dict, folder: Path, thumbs: Path, prefix: str = '') -> dict:
+    """Add the picture's size and a thumbnail. The picture is the file itself, or a video's poster."""
+    picture = next((item[k] for k in ('file', 'poster') if isinstance(item.get(k), str)
+                    and PurePosixPath(item[k]).suffix.lower() in IMAGES and (folder / item[k]).is_file()), None)
+    if not picture:
+        return item
+    item.update(describe(folder / picture))
+    name = re.sub(r'[^\w.-]+', '-', str(PurePosixPath(picture).with_suffix(''))) + '.webp'
+    item.update(thumbnail(folder / picture, thumbs / name), thumb=f'{prefix}{name}')
+    return item
 
 
 def safe_relative(value: str) -> str:
@@ -175,6 +249,9 @@ def pull(name: str) -> int:
     dest_name, types = CONTENT[name]
     dest = ASSETS / dest_name
     dest.mkdir(parents=True, exist_ok=True)
+    thumbs = dest / 'thumbs'
+    if thumbs.exists():
+        rmtree(thumbs)
     index = dest / 'index.json'
     old = json.loads(index.read_text(encoding='utf-8')) if index.is_file() else {}
     old_items = old.get('items', []) if isinstance(old, dict) else []
@@ -242,11 +319,43 @@ def pull(name: str) -> int:
                     (dest / item[key]).parent.mkdir(parents=True, exist_ok=True)
                     copy2(source / item[key], dest / item[key])
             items.append(item)
-    pulled = sorted({v for item in items for v in item.values() if isinstance(v, str) and safe_relative(v)})
-    hand = [item for item in hand if item['file'] not in pulled]
-    index.write_text(json.dumps({'items': items + hand, 'pulled': pulled}, indent=2, ensure_ascii=False) + '\n',
+    meta = ('thumb', 'tw', 'th', 'w', 'h', 'bytes')
+    pulled = sorted({v for item in items for k, v in item.items()
+                     if k not in meta and isinstance(v, str) and safe_relative(v)})
+    hand = [{k: v for k, v in item.items() if k not in meta} for item in hand if item['file'] not in pulled]
+    listed = [annotate(item, dest, thumbs, 'thumbs/') for item in items + hand]
+    index.write_text(json.dumps({'items': listed, 'pulled': pulled}, indent=2, ensure_ascii=False) + '\n',
                      encoding='utf-8')
-    return len(items) + len(hand)
+    return len(listed)
+
+
+def brand_index() -> int:
+    thumbs = ASSETS / 'thumbs' / 'brand'
+    if thumbs.exists():
+        rmtree(thumbs)
+    items = []
+    for file, tag, title, alt, white in BRAND:
+        if not (ASSETS / file).is_file():
+            continue
+        item = {'file': file, 'tag': tag, 'title': title, 'alt': alt}
+        if white and (ASSETS / white).is_file():
+            item['white'] = white
+        items.append(annotate(item, ASSETS, thumbs, 'thumbs/brand/'))
+    (ASSETS / 'brand.json').write_text(json.dumps({'items': items}, indent=2, ensure_ascii=False) + '\n',
+                                       encoding='utf-8')
+    return len(items)
+
+
+def files_index() -> int:
+    """Sizes of the pictures posts show (board art, kit, props, sprites, article figures, and the memes,
+    comics and gifs the home thread posts). Catalog thumbnails are left out."""
+    files = {}
+    for folder in ('board', 'kit', 'props', 'sprites', 'scene', 'article', 'memes', 'comics', 'gifs'):
+        for path in sorted((ASSETS / folder).rglob('*')):
+            if path.is_file() and path.suffix.lower() in IMAGES and 'thumbs' not in path.relative_to(ASSETS).parts:
+                files[path.relative_to(SITE).as_posix()] = describe(path)
+    (ASSETS / 'files.json').write_text(json.dumps(files, indent=1) + '\n', encoding='utf-8')
+    return len(files)
 
 
 def pull_texts() -> dict:
@@ -326,21 +435,20 @@ def main() -> None:
         source = PAINT / 'bg' / f'{name}.png'
         if source.exists():
             copy2(source, ASSETS / 'scene' / f'{name}.png')
-    widen('sky-grass')
-    widen('night-campfire', stars=True, mirror=True, shift=-200)
     pfp = ASSETS / 'kit' / 'pfp.png'
     Image.open(pfp).convert('RGB').resize((180, 180), Image.NEAREST).save(ASSETS / 'kit' / 'apple-touch-icon.png')
     Image.open(pfp).convert('RGB').resize((512, 512), Image.NEAREST).save(ASSETS / 'kit' / 'icon-512.png')
-    og_image()
-    print('empty-quote.png:', empty_quote_mark())
+    print('board art:', board_art())
     placeholders = [k for k, v in report.items() if v == 'placeholder']
     print('paint:', len(report) - len(placeholders), 'files; placeholders:', ', '.join(placeholders) or 'none')
     counts = {name: pull(name) for name in CONTENT}
     print('content:', ', '.join(f'{k} {v}' for k, v in counts.items()))
     print('empty:', ', '.join(k for k, v in counts.items() if not v) or 'none')
+    print('brand kit:', brand_index())
     texts = pull_texts()
     print('article.md:', 'yes' if texts.get('article') else 'missing',
           '; cult-playbook.md:', 'yes' if texts.get('cult-playbook') else 'missing')
+    print('files.json:', files_index())
     url = publish_meta()
     print('SITE_URL:', url or 'not set (no sitemap.xml; og image stays relative)')
 

@@ -15,22 +15,25 @@
     return base + value.replace(/^\.\//, '');
   }
 
+  // tags made here (code, images, link openers) are parked as tokens so later passes (bold, italics, the drawn
+  // ” ”) never rewrite their attributes; alt text with ” ” stays text.
   function inline(text, base) {
-    let html = escape(text).replace(/”\s?”/g, '<img class="quote-mark" src="assets/kit/empty-quote.png" width="440" height="150" alt="” ”">');
-    const codes = [];
-    html = html.replace(/`([^`]+)`/g, (_, code) => `\u0000${codes.push(code) - 1}\u0000`);
+    const kept = [];
+    const keep = (html) => `\u0000${kept.push(html) - 1}\u0000`;
+    let html = escape(text).replace(/`([^`]+)`/g, (_, code) => keep(`<code>${code}</code>`));
     html = html.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;[^&]*&quot;)?\)/g, (_, alt, src) => {
       const href = url(src, base);
-      return href ? `<img src="${href}" alt="${alt}" loading="lazy">` : '';
+      return href ? keep(`<img src="${href}" alt="${alt}" loading="lazy">`) : '';
     });
     html = html.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => {
       const target = url(href, '');
       if (!target) return label;
       const external = /^https:/i.test(target) ? ' target="_blank" rel="noopener"' : '';
-      return `<a href="${target}"${external}>${label}</a>`;
+      return `${keep(`<a href="${target}"${external}>`)}${label}</a>`;
     });
     html = html.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])[*_]([^*_]+)[*_](?=[^\w*]|$)/g, '$1<i>$2</i>');
-    return html.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
+    html = html.replace(/”\s?”/g, '<img class="quote-mark" src="assets/kit/empty-quote.png" width="440" height="150" alt="” ”">');
+    return html.replace(/\u0000(\d+)\u0000/g, (_, i) => kept[i]);
   }
 
   function cells(row) {
@@ -106,6 +109,9 @@
     }).join('\n');
   }
 
+  // picture sizes from copy-assets.py, so lazy images keep their space before they load
+  const sizes = fetch('assets/files.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+
   document.querySelectorAll('[data-md]').forEach(async (box) => {
     const path = box.dataset.md;
     try {
@@ -115,10 +121,15 @@
       if (box.dataset.mdOnly) markdown = sections(markdown, box.dataset.mdOnly);
       if ('mdDropTitle' in box.dataset) markdown = markdown.replace(/^\s*# .*\n/, '');
       if (!markdown.trim()) return;
+      const known = await sizes;
       box.innerHTML = render(markdown, path.slice(0, path.lastIndexOf('/') + 1));
+      box.querySelectorAll('img:not([width])').forEach((img) => {
+        const size = known[img.getAttribute('src')];
+        if (size) Object.assign(img, { width: size.w, height: size.h });
+      });
       box.classList.add('md-loaded');
       const h1 = box.querySelector('h1');
-      if (h1 && 'mdTitle' in box.dataset) document.title = `${h1.textContent} / gondola.`;
+      if (h1 && 'mdTitle' in box.dataset) document.title = `/gondola/ - ${h1.textContent}`;
     } catch {
       // keep the fallback
     }

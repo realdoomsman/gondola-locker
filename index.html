@@ -3,151 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#99d9ea">
-  <title>gondola. no hands.</title>
-  <meta name="description" content="he has no hands. he can't sell. every bag the bot buys gets locked 4 years on streamflow. check it yourself. $GONDOLA">
-  <meta property="og:title" content="gondola. no hands.">
-  <meta property="og:description" content="he has no hands. he can't sell. every bag the bot buys gets locked 4 years on streamflow. check it yourself. $GONDOLA">
+  <meta name="theme-color" content="#ffffee">
+  <title>/gondola/ - no hands</title>
+  <meta name="description" content="he has no hands. he can&#x27;t sell. gondola was not a mistake. every bag the bot buys gets locked 4 years on streamflow. check it yourself. $GONDOLA">
+  <link rel="canonical" href="https://gondola.locker/">
+  <meta property="og:title" content="/gondola/ - no hands">
+  <meta property="og:description" content="he has no hands. he can&#x27;t sell. gondola was not a mistake. every bag the bot buys gets locked 4 years on streamflow. check it yourself. $GONDOLA">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="gondola.">
+  <meta property="og:url" content="https://gondola.locker/">
+  <meta property="og:site_name" content="/gondola/">
   <meta property="og:image" content="https://gondola.locker/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="gondola standing in a field. no hands.">
+  <meta property="og:image:alt" content="gondola standing in a field. he has no hands. he can't sell.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="gondola. no hands.">
-  <meta name="twitter:description" content="he has no hands. he can't sell. every bag the bot buys gets locked 4 years on streamflow. check it yourself. $GONDOLA">
+  <meta name="twitter:site" content="@GondolaLocker">
+  <meta name="twitter:title" content="/gondola/ - no hands">
+  <meta name="twitter:description" content="he has no hands. he can&#x27;t sell. gondola was not a mistake. every bag the bot buys gets locked 4 years on streamflow. check it yourself. $GONDOLA">
   <meta name="twitter:image" content="https://gondola.locker/assets/og.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/kit/favicon-32.png">
   <link rel="icon" href="assets/kit/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/kit/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/board/banners/01.png" as="image">
   <link rel="stylesheet" href="style.css">
   <script src="config.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="board.js" defer></script>
   <script src="locks.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">skip</a>
-  <nav class="boardlist" aria-label="main">
-    <span>[ <a href="./" aria-current="page">gondola</a> / <a href="memes.html">memes</a> / <a href="comics.html">comics</a> / <a href="watch.html">watch</a> / <a href="stickers.html">stickers</a> / <a href="maker.html">maker</a> / <a href="cult.html">cult</a> / <a href="article.html">article</a> / <a href="kit.html">kit</a> ]</span>
+  <a class="skip" href="#main">skip to the posts</a>
+  <nav class="boardlist" id="top" aria-label="boards">
+    <span>[ <a href="./" aria-current="page" title="/gondola/ - gondola">gondola</a> / <a href="memes.html" title="/gondola/ - memes">memes</a> / <a href="comics.html" title="/gondola/ - comics">comics</a> / <a href="watch.html" title="/gondola/ - watch">watch</a> / <a href="stickers.html" title="/gondola/ - stickers">stickers</a> / <a href="maker.html" title="/gondola/ - maker">maker</a> / <a href="cult.html" title="/gondola/ - cult">cult</a> / <a href="article.html" title="/gondola/ - article">article</a> / <a href="kit.html" title="/gondola/ - kit">kit</a> ]</span>
     <span>[ <a data-link="pump" data-label="buy" data-soon="buy (soon)" rel="noopener" target="_blank">buy (soon)</a> / <a data-link="x" data-label="x" data-soon="x (soon)" rel="noopener" target="_blank">x (soon)</a> ]</span>
   </nav>
-
+  <header class="board-header">
+    <a class="banner" href="./" title="/gondola/"><img data-banner src="assets/board/banners/01.png" width="300" height="100" alt="/gondola/ banner, painted in ms paint"></a>
+    <h1 class="board-title">/gondola/ - no hands</h1>
+    <p class="board-sub">he has no hands. he can't sell.</p>
+  </header>
+  <hr>
+  <div class="postform-toggle">[<a href="#postform" data-postform-toggle>post a reply</a>]</div>
+  <form id="postform" data-postform hidden>
+    <table class="postform"><tbody>
+      <tr><td class="postblock"><label for="pf-name">name</label></td><td><input id="pf-name" type="text" value="Anonymous" autocomplete="off"></td></tr>
+      <tr><td class="postblock"><label for="pf-comment">comment</label></td><td><textarea id="pf-comment" placeholder="” ”"></textarea></td></tr>
+      <tr><td class="postblock">verification</td><td><label class="row-inline"><input type="checkbox" required> i have no hands</label></td></tr>
+      <tr><td class="postblock">file</td><td><div class="row-inline"><button type="button" disabled>choose file</button> <span class="note">he can't pick one up.</span></div></td></tr>
+      <tr><td class="postblock"></td><td><div class="row-inline"><button type="submit">post</button> <span class="note">nothing here is sent anywhere.</span></div></td></tr>
+    </tbody></table>
+  </form>
+  <p class="post-error" data-post-error hidden aria-live="polite"></p>
+  <hr>
+  <div class="navlinks"><span class="brackets"><a href="./">return</a></span> <span class="brackets"><a href="memes.html">catalog</a></span> <span class="brackets"><a href="#bottom">bottom</a></span> <span class="brackets"><button type="button" class="linkish" data-update>update</button></span><span class="stats" data-thread-stats></span></div>
+  <hr>
   <main id="main">
-    <section class="hero scene scene-day" aria-labelledby="hero-title">
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <h1 id="hero-title"><img src="assets/kit/logo.png" width="949" height="403" alt="gondola"></h1>
-          <p class="tagline">he has no hands.<br>he can't sell.</p>
-          <div class="ca-box is-soon" data-ca-box>
-            <span class="ca-label">ca</span>
-            <code data-ca>soon.</code>
-            <button type="button" data-copy-ca disabled>copy</button>
-          </div>
-          <p class="hero-links">
-            <a class="btn" data-link="pump" data-label="buy on pump.fun" data-soon="pump.fun (soon)" rel="noopener" target="_blank">pump.fun (soon)</a>
-            <a class="btn btn-quiet" data-link="x" data-label="x" data-soon="x (soon)" rel="noopener" target="_blank">x (soon)</a>
-          </p>
-        </div>
-        <img class="hero-gondola" src="assets/sprites/stand.png" width="635" height="664" alt="gondola standing there. long legs, no arms. watching you.">
+  <div class="board">
+  <div class="thread" id="t4815162342">
+    <div class="postContainer opContainer" id="pc4815162342">
+      <div class="post op " id="p4815162342">
+        <div class="file"><div class="fileText">File: <a href="assets/board/op.png" target="_blank" rel="noopener">gondola.png</a> <span data-fileinfo="assets/board/op.png">(800x800)</span></div><a class="fileThumb" href="assets/board/op.png" data-expand><img src="assets/board/op.png" width="800" height="800" alt="gondola standing in a field. long legs, no arms. watching you." decoding="async"></a></div>
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162342"> <span class="subject">no hands</span> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:00:00</span> <span class="postNum"><a href="#p4815162342" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162342" title="reply to this post">4815162342</a></span> <span class="brackets"><a class="replylink reply-to" href="#postform" data-reply="4815162342">reply</a></span> <span class="backlinks"></span></div>
+        <blockquote class="postMessage"><span class="quote">&gt;be gondola</span><br><span class="quote">&gt;no arms. no body. a head on two long legs</span><br><span class="quote">&gt;everyone else has hands</span><br><span class="quote">&gt;buy. sell. ape. hedge. panic.</span><br><span class="quote">&gt;never got the option</span><strong class="op-line">he has no hands. he can't sell.</strong>
+          <div class="ca-box is-soon" data-ca-box><span class="ca-label">ca</span><code data-ca>soon.</code><button type="button" data-copy-ca disabled>copy</button></div>
+          <p class="big-links"><span class="brackets"><a data-link="pump" data-label="buy on pump.fun" data-soon="pump.fun (soon)" rel="noopener" target="_blank">pump.fun (soon)</a></span> <span class="brackets"><a data-link="x" data-label="x" data-soon="x (soon)" rel="noopener" target="_blank">x (soon)</a></span> <span class="brackets"><a href="#p4815162367">the locks</a></span></p></blockquote>
       </div>
-    </section>
-
-    <section class="board" id="lore" aria-labelledby="lore-title">
-      <h2 class="board-title" id="lore-title">/gondola/ - the lore</h2>
-      <hr>
-      <article class="post op">
-        <img class="post-file" src="assets/kit/pfp.png" width="800" height="800" alt="gondola. a brown head on two long legs." loading="lazy">
-        <p class="post-head"><span class="subject">no hands</span> <span class="name">Anonymous</span> <span class="meta">$gondola</span></p>
-        <blockquote class="post-body">
-          <p>every chart, every day, someone tells you to do something.<br>buy. sell. ape. hedge. panic.</p>
-          <p>every one of those is done with hands.</p>
-          <p>gondola has no hands. he never got the option.</p>
-          <p>so he does the only thing he can. he watches.<br>up, down, sideways. he's still standing there.</p>
-        </blockquote>
-      </article>
-      <article class="post reply">
-        <p class="post-head"><span class="name">Anonymous</span> <span class="meta">krautchan, nov 2015</span></p>
-        <blockquote class="post-body"><p class="quote">&gt;gondola was not a mistake.</p></blockquote>
-      </article>
-      <article class="post reply">
-        <p class="post-head"><span class="name">Anonymous</span> <span class="meta">his vk profile, via know your meme</span></p>
-        <blockquote class="post-body">
-          <p class="quote">&gt;gondolas are relaxed, harmless creatures that observe their environment. they rarely interfere anything, but just keep observing.</p>
-          <p class="quote">&gt;having no hands he embodies the taoist principle of wu-wei (non-action).</p>
-        </blockquote>
-      </article>
-      <article class="post reply">
-        <p class="post-head"><span class="name">gondola</span> <span class="meta">his only quote</span></p>
-        <blockquote class="post-body"><p class="silence"><img class="quote-mark" src="assets/kit/empty-quote.png" width="440" height="150" alt="” ”"></p></blockquote>
-      </article>
-      <p class="credit">gondola was first drawn by an anon on ylilauta /int/ in 2015. he isn't ours. we just watch him.
-        sources: <a href="https://knowyourmeme.com/memes/gondola" rel="noopener" target="_blank">know your meme</a>, <a href="https://meemi.info/w/Gondola" rel="noopener" target="_blank">meemi.info</a>.</p>
-    </section>
-
-    <section class="nohands" id="no-hands" aria-labelledby="nohands-title">
-      <div class="scene scene-night nohands-scene">
-        <div class="nohands-head">
-          <h2 id="nohands-title">no hands.</h2>
-          <p>every bag the bot buys gets locked.<br>locked 4 years. can't be canceled.<br>check it yourself.</p>
-        </div>
-        <img class="night-gondola" src="assets/sprites/behind.png" width="636" height="666" alt="gondola from behind, watching the campfire." loading="lazy">
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162345">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162345">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162345"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:01:13</span> <span class="postNum"><a href="#p4815162345" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162345" title="reply to this post">4815162345</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/board/chart.png" target="_blank" rel="noopener">every chart.png</a> <span data-fileinfo="assets/board/chart.png">(800x800)</span></div><a class="fileThumb" href="assets/board/chart.png" data-expand><img src="assets/board/chart.png" width="800" height="800" alt="gondola standing in front of a big red chart going down." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162342">&gt;&gt;4815162342</a><br>every chart, every day, someone tells you to do something.<br>buy. sell. ape. hedge. panic.<br><br>every one of those is done with hands.<br><br>gondola has no hands. he never got the option.<br><br>so he does the only thing he can. he watches.<br>up, down, sideways. he's still standing there.</blockquote>
       </div>
-
-      <div class="board">
-        <div class="counters" aria-live="polite">
-          <div class="counter"><span class="counter-value" data-stat="locks">soon</span><span class="counter-label">bags with no hands</span></div>
-          <div class="counter"><span class="counter-value" data-stat="locked">soon</span><span class="counter-label">$gondola locked</span></div>
-          <div class="counter"><span class="counter-value" data-stat="pct">soon</span><span class="counter-label">of the supply locked</span></div>
-          <div class="counter"><span class="counter-value" data-stat="pending">soon</span><span class="counter-label" data-stat="pending-label">next lock</span></div>
-        </div>
-        <p class="keeper-note" data-keeper-note>the bot isn't running yet. soon.</p>
-
-        <div class="how-it-works">
-          <p class="quote">&gt;creator fees go to the bot wallet</p>
-          <p class="quote">&gt;the bot claims them and buys $gondola</p>
-          <p class="quote">&gt;it locks what it buys on streamflow for 4 years, in batches</p>
-          <p class="quote">&gt;the dev buy at launch is locked the same way</p>
-          <p>every lock is made so nobody can cancel it or transfer it. each one unlocks 4 years after it was made, and then the tokens go back to the wallet that locked it: the bot wallet for the bot's bags, the dev wallet for the dev bag. nothing moves by itself.</p>
-          <p class="wallet-line" data-wallets hidden></p>
-        </div>
-
-        <h3 class="sub-title">the dev bag.</h3>
-        <div class="lock-list" data-dev-locks><p class="empty">soon.</p></div>
-
-        <h3 class="sub-title">the bot's bags.</h3>
-        <div class="lock-list" data-bot-locks><p class="empty">soon.</p></div>
-
-        <div data-other hidden>
-          <h3 class="sub-title">not counted.</h3>
-          <p class="aside">streams these wallets made for $gondola that don't meet the lock rules (closed, cancelable, transferable or top-up). they're left out of every number above.</p>
-          <div class="lock-list" data-other-locks></div>
-        </div>
-
-        <details class="recent" data-recent hidden>
-          <summary>recent buys</summary>
-          <ul data-recent-list></ul>
-        </details>
-
-        <h3 class="sub-title" id="check">check it yourself.</h3>
-        <ol class="check-steps">
-          <li>open any bag above. it goes to its page on <b>app.streamflow.finance</b>, not this site.</li>
-          <li>the amount there should match the amount here.</li>
-          <li>find the unlock date. it's 4 years after the lock was made.</li>
-          <li>find who can cancel it and who can transfer it. it should say nobody, on both.</li>
-          <li>the sender and the recipient are the same wallet: the bot wallet (Fyhre3xp…8wBc), or the dev wallet for the dev bag. that's where the tokens go after 4 years. paste it into solscan and you'll see every buy it made.</li>
-        </ol>
-        <p class="aside">this page reads the locks from the chain every minute. if it ever disagrees with streamflow, believe streamflow.</p>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162349">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162349">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162349"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="source">via krautchan, nov 2015</span> <span class="dateTime">11/27/26(Fri)21:02:40</span> <span class="postNum"><a href="#p4815162349" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162349" title="reply to this post">4815162349</a></span> <span class="backlinks"></span></div>
+        
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162342">&gt;&gt;4815162342</a><br><span class="quote">&gt;gondola was not a mistake.</span></blockquote>
       </div>
-    </section>
-
-    <section class="cult" id="cult" aria-labelledby="cult-title">
-      <img class="cult-scene" src="assets/kit/banner-1500x500.png" width="1500" height="500" alt="gondola standing on a little hill at sunset, watching the sea." loading="lazy">
-      <div class="board">
-        <h2 class="board-title" id="cult-title">how to be gondola</h2>
-        <hr>
-        <dl class="cult-list">
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162350">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162350">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162350"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="source">his vk profile, via know your meme</span> <span class="dateTime">11/27/26(Fri)21:03:05</span> <span class="postNum"><a href="#p4815162350" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162350" title="reply to this post">4815162350</a></span> <span class="backlinks"></span></div>
+        
+        <blockquote class="postMessage"><span class="quote">&gt;gondolas are relaxed, harmless creatures that observe their environment. they rarely interfere anything, but just keep observing.</span><br><span class="quote">&gt;having no hands he embodies the taoist principle of wu-wei (non-action).</span></blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162353">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162353">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162353"> <span class="nameBlock"><span class="name">gondola</span></span> <span class="source">his only quote</span> <span class="dateTime">11/27/26(Fri)21:04:31</span> <span class="postNum"><a href="#p4815162353" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162353" title="reply to this post">4815162353</a></span> <span class="backlinks"></span></div>
+        
+        <blockquote class="postMessage"><span class="silence"><img class="quote-mark" src="assets/kit/empty-quote.png" width="440" height="150" alt="” ”"></span></blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162356">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162356">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162356"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:06:12</span> <span class="postNum"><a href="#p4815162356" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162356" title="reply to this post">4815162356</a></span> <span class="backlinks"></span></div>
+        
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162353">&gt;&gt;4815162353</a><br>gondola was first drawn by an anon on ylilauta /int/ in 2015. he isn't ours. we just watch him.<br>sources: <a href="https://knowyourmeme.com/memes/gondola" rel="noopener" target="_blank">know your meme</a>, <a href="https://meemi.info/w/Gondola" rel="noopener" target="_blank">meemi.info</a>.</blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162357">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply" id="p4815162357">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162357"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:07:02</span> <span class="postNum"><a href="#p4815162357" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162357" title="reply to this post">4815162357</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/memes/01-red-chart-no-hands.png" target="_blank" rel="noopener">no hands.png</a> <span data-fileinfo="assets/memes/01-red-chart-no-hands.png">(1080x1080)</span></div><a class="fileThumb" href="assets/memes/01-red-chart-no-hands.png" data-expand><img src="assets/memes/thumbs/01-red-chart-no-hands.webp" width="300" height="300" alt="gondola standing in front of a giant red candle chart. no hands." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162345">&gt;&gt;4815162345</a><br>this one goes in every red thread.<br>no caption needed. he already said it.</blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162358">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply" id="p4815162358">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162358"> <span class="subject">still standing</span> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:07:40</span> <span class="postNum"><a href="#p4815162358" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162358" title="reply to this post">4815162358</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/comics/01_still_standing.png" target="_blank" rel="noopener">still standing.png</a> <span data-fileinfo="assets/comics/01_still_standing.png">(1080x1114)</span></div><a class="fileThumb" href="assets/comics/01_still_standing.png" data-expand><img src="assets/comics/thumbs/01_still_standing.webp" width="291" height="300" alt="four panels. the market dumps 40%, everyone screams with their hands up, gondola stands there. a week later he's in the same spot with a cobweb between his legs." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><span class="quote">&gt;market dumps 40%</span><br><span class="quote">&gt;everyone screams, hands in the air</span><br><span class="quote">&gt;gondola stands there</span><br><span class="quote">&gt;a week later</span><br><span class="quote">&gt;still standing there</span><br><br>drew a comic. nothing happens in it. <a href="comics.html">more of them</a>.</blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162359">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162359">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162359"> <span class="subject">how to be gondola</span> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:08:47</span> <span class="postNum"><a href="#p4815162359" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162359" title="reply to this post">4815162359</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/board/sunset.png" target="_blank" rel="noopener">just watch.png</a> <span data-fileinfo="assets/board/sunset.png">(800x800)</span></div><a class="fileThumb" href="assets/board/sunset.png" data-expand><img src="assets/board/sunset.png" width="800" height="800" alt="gondola from behind, standing in the sea, watching the sunset." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><dl class="cult-list">
           <dt>the greeting is silence.</dt><dd>someone says gm? reply <img class="quote-mark" src="assets/kit/empty-quote.png" width="440" height="150" alt="” ”"></dd>
           <dt>no hands.</dt><dd>the answer to every urge to sell, ape or panic.</dd>
           <dt>just watch.</dt><dd>that's the whole instruction.</dd>
@@ -155,15 +139,97 @@
           <dt>armless.</dt><dd>a holder. someone who sold? "he had hands."</dd>
           <dt>"n bags with no hands."</dt><dd>the lock count, said instead of a price. right now: <span data-stat="cult-count">soon</span>.</dd>
         </dl>
-        <p class="cult-links"><a class="btn" href="kit.html">get the pfp</a> <a class="btn btn-quiet" href="cult.html">the whole cult</a> <a class="btn btn-quiet" href="maker.html">make one</a></p>
+        <p class="big-links"><span class="brackets"><a href="kit.html">get the pfp</a></span> <span class="brackets"><a href="cult.html">the whole cult</a></span> <span class="brackets"><a href="maker.html">make one</a></span></p></blockquote>
       </div>
-    </section>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162360">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply" id="p4815162360">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162360"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:09:31</span> <span class="postNum"><a href="#p4815162360" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162360" title="reply to this post">4815162360</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/gifs/02_slow_blink.gif" target="_blank" rel="noopener">slow blink.gif</a> <span data-fileinfo="assets/gifs/02_slow_blink.gif">(480x480)</span></div><a class="fileThumb" href="assets/gifs/02_slow_blink.gif" data-expand><img src="assets/gifs/thumbs/02_slow_blink.webp" width="300" height="300" alt="gondola's face up close, staring at you. he blinks once, very slowly." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162359">&gt;&gt;4815162359</a><br>for when someone asks what he does.<br>click it. that's the answer.</blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162361">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply" id="p4815162361">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162361"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:09:58</span> <span class="postNum"><a href="#p4815162361" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162361" title="reply to this post">4815162361</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/memes/07-everyone-had-hands.png" target="_blank" rel="noopener">everyone had hands.png</a> <span data-fileinfo="assets/memes/07-everyone-had-hands.png">(1080x1080)</span></div><a class="fileThumb" href="assets/memes/07-everyone-had-hands.png" data-expand><img src="assets/memes/thumbs/07-everyone-had-hands.webp" width="300" height="300" alt="a crowd screaming with their hands in the air under a red chart. gondola stands in the middle, completely still." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><span class="quote">&gt;everyone had hands</span><br><span class="quote">&gt;everyone used them</span><br>he didn't.</blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162362">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162362">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162362"> <span class="nameBlock"><span class="name">Anonymous</span></span> <span class="dateTime">11/27/26(Fri)21:10:20</span> <span class="postNum"><a href="#p4815162362" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162362" title="reply to this post">4815162362</a></span> <span class="backlinks"></span></div>
+        
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162361">&gt;&gt;4815162361</a><br>more where those came from:<ul class="board-links">
+          <li><a href="memes.html">&gt;&gt;&gt;/gondola/memes</a> <span class="small">take any of them. post them anywhere.</span></li>
+          <li><a href="comics.html">&gt;&gt;&gt;/gondola/comics</a> <span class="small">he walks in. he watches. that's the comic.</span></li>
+          <li><a href="watch.html">&gt;&gt;&gt;/gondola/watch</a> <span class="small">the trailer and gifs.</span></li>
+          <li><a href="stickers.html">&gt;&gt;&gt;/gondola/stickers</a> <span class="small">for replies that should be quiet.</span></li>
+          <li><a href="maker.html">&gt;&gt;&gt;/gondola/maker</a> <span class="small">put him somewhere. say almost nothing.</span></li>
+          <li><a href="article.html">&gt;&gt;&gt;/gondola/article</a> <span class="small">gondola was not a mistake. the long version.</span></li>
+          <li><a href="kit.html">&gt;&gt;&gt;/gondola/kit</a> <span class="small">pfps, banners, sprites, templates.</span></li>
+        </ul></blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162367">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply pinned" id="p4815162367">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162367"> <span class="subject">no hands. (the locks)</span> <span class="nameBlock"><span class="name">gondola bot</span></span> <span class="dateTime">11/27/26(Fri)21:12:00</span> <span class="postNum"><a href="#p4815162367" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162367" title="reply to this post">4815162367</a></span> <img class="postIcon" src="assets/board/sticky.png" width="16" height="16" alt="sticky" title="sticky"> <img class="postIcon" src="assets/board/closed.png" width="16" height="16" alt="locked" title="locked"> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/board/locks.png" target="_blank" rel="noopener">no hands.png</a> <span data-fileinfo="assets/board/locks.png">(800x800)</span></div><a class="fileThumb" href="assets/board/locks.png" data-expand><img src="assets/board/locks.png" width="800" height="800" alt="gondola from behind, watching a campfire at night. a padlock in the grass." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><span class="quote">&gt;creator fees go to the bot wallet</span><br><span class="quote">&gt;the bot claims them and buys $gondola</span><br><span class="quote">&gt;it locks what it buys on streamflow for 4 years, in batches</span><br><span class="quote">&gt;the dev buy at launch is locked the same way</span><br><br>every lock is made so nobody can cancel it or transfer it. each one unlocks 4 years after it was made, and then the tokens go back to the wallet that locked it: the bot wallet for the bot's bags, the dev wallet for the dev bag. nothing moves by itself.
+          <table class="stats-table" aria-live="polite"><tbody>
+            <tr><th scope="row">bags with no hands</th><td><b data-stat="locks">soon</b></td></tr>
+            <tr><th scope="row">$gondola locked</th><td><b data-stat="locked">soon</b></td></tr>
+            <tr><th scope="row">of the supply locked</th><td><b data-stat="pct">soon</b></td></tr>
+            <tr><th scope="row">next lock</th><td><b data-stat="pending">soon</b><span class="detail" data-stat="pending-label">next lock</span></td></tr>
+          </tbody></table>
+          <p class="keeper-note" data-keeper-note>the bot isn't running yet. soon.</p>
+          <p class="wallet-line" data-wallets hidden></p>
+          <span class="brackets"><button type="button" class="linkish" data-update>update</button></span> <span class="brackets"><a class="quotelink" href="#p4815162369">&gt;&gt;4815162369</a> check it yourself</span></blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162369">
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162369">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162369"> <span class="subject">check it yourself</span> <span class="nameBlock"><span class="name">gondola bot</span></span> <span class="dateTime">11/27/26(Fri)21:13:30</span> <span class="postNum"><a href="#p4815162369" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162369" title="reply to this post">4815162369</a></span> <span class="backlinks"></span></div>
+        <div class="file"><div class="fileText">File: <a href="assets/article/fig/02_check.png" target="_blank" rel="noopener">how to check a lock.png</a> <span data-fileinfo="assets/article/fig/02_check.png">(1600x1060)</span></div><a class="fileThumb" href="assets/article/fig/02_check.png" data-expand><img src="assets/article/fig/02_check.png" width="1600" height="1060" alt="ms paint drawing of a streamflow lock page with the unlock date, who can cancel, who can transfer and the sender circled in red." loading="lazy" decoding="async"></a></div>
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162367">&gt;&gt;4815162367</a><br><ol class="check-steps">
+          <li>open any bag below. it goes to its page on <b>app.streamflow.finance</b>, not this site.</li>
+          <li>the amount there should match the amount here.</li>
+          <li>find the unlock date. it's 4 years after the lock was made.</li>
+          <li>find who can cancel it and who can transfer it. it should say nobody, on both.</li>
+          <li>the sender and the recipient are the same wallet: the bot wallet (Fyhre3xp…8wBc), or the dev wallet for the dev bag. that's where the tokens go after 4 years. paste it into solscan and you'll see every buy it made.</li>
+        </ol>
+        <span class="small">this page reads the locks from the chain every minute. if it ever disagrees with streamflow, believe streamflow.</span></blockquote>
+      </div>
+    </div>
+    <div class="postContainer replyContainer" id="pc4815162371" data-recent hidden>
+      <div class="sideArrows" aria-hidden="true">&gt;&gt;</div>
+      <div class="post reply " id="p4815162371">
+        <div class="postInfo"><input type="checkbox" aria-label="select post 4815162371"> <span class="subject">recent buys</span> <span class="nameBlock"><span class="name">gondola bot</span></span> <span class="dateTime">11/27/26(Fri)21:14:02</span> <span class="postNum"><a href="#p4815162371" title="link to this post">No.</a><a class="reply-to" href="#postform" data-reply="4815162371" title="reply to this post">4815162371</a></span> <span class="backlinks"></span></div>
+        
+        <blockquote class="postMessage"><a class="quotelink" href="#p4815162367">&gt;&gt;4815162367</a><br><ul class="recent-list" data-recent-list></ul></blockquote>
+      </div>
+    </div>
+    <div class="lock-list" data-dev-locks></div>
+    <div class="lock-list" data-bot-locks></div>
+    <div class="lock-list" data-other-locks></div>
+  </div>
+  </div>
   </main>
-
+  <hr>
+  <div class="navlinks" id="bottom"><span class="brackets"><a href="./">return</a></span> <span class="brackets"><a href="memes.html">catalog</a></span> <span class="brackets"><a href="#top">top</a></span> <span class="brackets"><button type="button" class="linkish" data-update>update</button></span><span class="stats" data-thread-stats></span></div>
+  <nav class="boardlist" aria-label="boards">
+    <span>[ <a href="./" aria-current="page" title="/gondola/ - gondola">gondola</a> / <a href="memes.html" title="/gondola/ - memes">memes</a> / <a href="comics.html" title="/gondola/ - comics">comics</a> / <a href="watch.html" title="/gondola/ - watch">watch</a> / <a href="stickers.html" title="/gondola/ - stickers">stickers</a> / <a href="maker.html" title="/gondola/ - maker">maker</a> / <a href="cult.html" title="/gondola/ - cult">cult</a> / <a href="article.html" title="/gondola/ - article">article</a> / <a href="kit.html" title="/gondola/ - kit">kit</a> ]</span>
+    <span>[ <a data-link="pump" data-label="buy" data-soon="buy (soon)" rel="noopener" target="_blank">buy (soon)</a> / <a data-link="x" data-label="x" data-soon="x (soon)" rel="noopener" target="_blank">x (soon)</a> ]</span>
+  </nav>
   <footer class="footer">
     <p class="creed">gondola was not a mistake.</p>
     <p>$GONDOLA is a meme coin. no promises, no roadmap, nothing to expect. each lock unlocks 4 years after it was made, back to the wallet that made it. anyone who buys can sell whenever they want. not financial advice.</p>
-    <p class="footer-links">[ <a href="./">gondola</a> / <a href="memes.html">memes</a> / <a href="comics.html">comics</a> / <a href="watch.html">watch</a> / <a href="stickers.html">stickers</a> / <a href="maker.html">maker</a> / <a href="cult.html">cult</a> / <a href="article.html">article</a> / <a href="kit.html">kit</a> ]</p>
+    <p>gondola was first drawn by an anon on ylilauta /int/ in 2015. he isn't ours. we just watch him.</p>
   </footer>
 </body>
 </html>

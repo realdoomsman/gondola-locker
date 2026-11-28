@@ -5,350 +5,650 @@
       "use": "gm",
       "caption": "” ”",
       "title": "” ”",
-      "alt": "Sunrise over a green hill. Gondola stands facing you. Above him, only an empty quote: ” ”"
+      "alt": "Sunrise over a green hill. Gondola stands facing you. Above him, only an empty quote: ” ”",
+      "w": 1200,
+      "h": 900,
+      "bytes": 11270,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/01_gm.webp"
     },
     {
       "file": "02_gn.png",
       "use": "gn",
       "caption": "gn. he'll be here.",
       "title": "gn. he'll be here.",
-      "alt": "Night, stars and a crescent moon. Gondola stands on the dark hill, watching. Caption: gn. he'll be here."
+      "alt": "Night, stars and a crescent moon. Gondola stands on the dark hill, watching. Caption: gn. he'll be here.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 15266,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/02_gn.webp"
     },
     {
       "file": "03_wen.png",
       "use": "wen?",
       "caption": "wen? he doesn't ask.",
       "title": "wen? he doesn't ask.",
-      "alt": "A plain room with a big wall clock. Gondola stands under it, staring at you. Caption: wen? he doesn't ask."
+      "alt": "A plain room with a big wall clock. Gondola stands under it, staring at you. Caption: wen? he doesn't ask.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 16963,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/03_wen.webp"
     },
     {
       "file": "04_so_over.png",
       "use": "it's so over",
       "caption": "so over. he's still here.",
       "title": "so over. he's still here.",
-      "alt": "A huge red candle chart crashes on the wall behind Gondola. He stands in front of it. Caption: so over. he's still here."
+      "alt": "A huge red candle chart crashes on the wall behind Gondola. He stands in front of it. Caption: so over. he's still here.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21026,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/04_so_over.webp"
     },
     {
       "file": "05_so_back.png",
       "use": "we're so back",
       "caption": "so back. he never left.",
       "title": "so back. he never left.",
-      "alt": "A green candle chart climbs up the wall. Gondola stands in front of it, same face. Caption: so back. he never left."
+      "alt": "A green candle chart climbs up the wall. Gondola stands in front of it, same face. Caption: so back. he never left.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 20673,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/05_so_back.webp"
     },
     {
       "file": "06_dev.png",
       "use": "dev? / is the dev bag locked?",
       "caption": "dev buy: locked 4 years. check it yourself.",
       "title": "dev buy: locked 4 years. check it yourself.",
-      "alt": "A money bag with a big gold padlock next to Gondola. Caption: dev buy: locked 4 years. check it yourself."
+      "alt": "A money bag with a big gold padlock next to Gondola. Caption: dev buy: locked 4 years. check it yourself.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 23101,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/06_dev.webp"
     },
     {
       "file": "07_bullish.png",
       "use": "bullish",
       "caption": "bullish. no hands.",
       "title": "bullish. no hands.",
-      "alt": "A giant green arrow shoots up behind Gondola. Caption: bullish. no hands."
+      "alt": "A giant green arrow shoots up behind Gondola. Caption: bullish. no hands.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21247,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/07_bullish.webp"
     },
     {
       "file": "08_bearish.png",
       "use": "bearish",
       "caption": "bearish. no hands.",
       "title": "bearish. no hands.",
-      "alt": "A giant red arrow crashes down behind Gondola. Caption: bearish. no hands."
+      "alt": "A giant red arrow crashes down behind Gondola. Caption: bearish. no hands.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 23064,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/08_bearish.webp"
     },
     {
       "file": "09_chart.png",
       "use": "chart?",
       "caption": "chart? he's looking at it.",
       "title": "chart? he's looking at it.",
-      "alt": "Gondola stands over a giant phone showing a candle chart, looking at it. Caption: chart? he's looking at it."
+      "alt": "Gondola stands over a giant phone showing a candle chart, looking at it. Caption: chart? he's looking at it.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21875,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/09_chart.webp"
     },
     {
       "file": "10_sell.png",
       "use": "someone posts a sell button / \"just sell\"",
       "caption": "sell? with what.",
       "title": "sell? with what.",
-      "alt": "A giant phone with a big red SELL button stands in front of Gondola. He has no hands. Caption: sell? with what."
+      "alt": "A giant phone with a big red SELL button stands in front of Gondola. He has no hands. Caption: sell? with what.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 17080,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/10_sell.webp"
     },
     {
       "file": "11_paper_hands.png",
       "use": "paper hands",
       "caption": "paper hands. he has none.",
       "title": "paper hands. he has none.",
-      "alt": "Two white paper hands blow away across the sky. Gondola stands on the grass, watching. Caption: paper hands. he has none."
+      "alt": "Two white paper hands blow away across the sky. Gondola stands on the grass, watching. Caption: paper hands. he has none.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 20970,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/11_paper_hands.webp"
     },
     {
       "file": "12_no_hands.png",
       "use": "any urge to sell, ape or panic",
       "caption": "no hands.",
       "title": "no hands.",
-      "alt": "Gondola stands on plain white, legs apart, no arms. Caption: no hands."
+      "alt": "Gondola stands on plain white, legs apart, no arms. Caption: no hands.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 11612,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/12_no_hands.webp"
     },
     {
       "file": "13_just_watch.png",
       "use": "what do we do now?",
       "caption": "just watch.",
       "title": "just watch.",
-      "alt": "Gondola, seen from behind, stands on a hill watching the sunset over the sea. Caption: just watch."
+      "alt": "Gondola, seen from behind, stands on a hill watching the sunset over the sea. Caption: just watch.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 16343,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/13_just_watch.webp"
     },
     {
       "file": "14_noted.png",
       "use": "noted / ok",
       "caption": "noted.",
       "title": "noted.",
-      "alt": "Gondola stands in a plain blue MS Paint room, staring straight at you. Caption: noted."
+      "alt": "Gondola stands in a plain blue MS Paint room, staring straight at you. Caption: noted.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 12237,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/14_noted.webp"
     },
     {
       "file": "15_he_saw.png",
       "use": "he saw that",
       "caption": "he saw.",
       "title": "he saw.",
-      "alt": "Gondola peeks out from behind a purple wall on the right, staring. Caption: he saw."
+      "alt": "Gondola peeks out from behind a purple wall on the right, staring. Caption: he saw.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 11540,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/15_he_saw.webp"
     },
     {
       "file": "16_fud.png",
       "use": "fud",
       "caption": "fud. he watched it.",
       "title": "fud. he watched it.",
-      "alt": "A stick man yells at Gondola through a red megaphone. Gondola stands there. Caption: fud. he watched it."
+      "alt": "A stick man yells at Gondola through a red megaphone. Gondola stands there. Caption: fud. he watched it.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21516,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/16_fud.webp"
     },
     {
       "file": "17_red_day.png",
       "use": "red day",
       "caption": "red day. he stood in it.",
       "title": "red day. he stood in it.",
-      "alt": "Dark rain clouds and blue rain over red candles. Gondola stands in the rain. Caption: red day. he stood in it."
+      "alt": "Dark rain clouds and blue rain over red candles. Gondola stands in the rain. Caption: red day. he stood in it.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 23066,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/17_red_day.webp"
     },
     {
       "file": "18_green_day.png",
       "use": "green day",
       "caption": "green day. same face.",
       "title": "green day. same face.",
-      "alt": "A bright sunny day on a green hill. Gondola stands there with his usual face. Caption: green day. same face."
+      "alt": "A bright sunny day on a green hill. Gondola stands there with his usual face. Caption: green day. same face.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 19912,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/18_green_day.webp"
     },
     {
       "file": "19_what_does_it_do.png",
       "use": "what does it do?",
       "caption": "what does it do? nothing. he watches.",
       "title": "what does it do? nothing. he watches.",
-      "alt": "A museum: Gondola stands on a white plinth with a little plaque. Caption: what does it do? nothing. he watches."
+      "alt": "A museum: Gondola stands on a white plinth with a little plaque. Caption: what does it do? nothing. he watches.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 19365,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/19_what_does_it_do.webp"
     },
     {
       "file": "20_lock_receipt.png",
       "use": "lock receipt (fill in the number)",
       "caption": "bag #____ locked 4 years. no hands.",
       "title": "bag #____ locked 4 years. no hands.",
-      "alt": "Template: a gold padlock on a money bag, Gondola beside it. Caption: bag #____ locked 4 years. no hands. Write the bag number on the line."
+      "alt": "Template: a gold padlock on a money bag, Gondola beside it. Caption: bag #____ locked 4 years. no hands. Write the bag number on the line.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21478,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/20_lock_receipt.webp"
     },
     {
       "file": "21_lock_count.png",
       "use": "lock count (fill in the number)",
       "caption": "____ bags with no hands.",
       "title": "____ bags with no hands.",
-      "alt": "Template: a row of locked money bags and Gondola. Caption: ____ bags with no hands. Write the count on the line."
+      "alt": "Template: a row of locked money bags and Gondola. Caption: ____ bags with no hands. Write the count on the line.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 18990,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/21_lock_count.webp"
     },
     {
       "file": "22_empty_quote.png",
       "use": "reply to anything",
       "caption": "” ”",
       "title": "” ”",
-      "alt": "Plain white. A tiny Gondola stands in the corner under a huge empty quote: ” ”"
+      "alt": "Plain white. A tiny Gondola stands in the corner under a huge empty quote: ” ”",
+      "w": 1200,
+      "h": 900,
+      "bytes": 7614,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/22_empty_quote.webp"
     },
     {
       "file": "23_welcome.png",
       "use": "new holder / welcome",
       "caption": "welcome. you're armless now.",
       "title": "welcome. you're armless now.",
-      "alt": "Gondola stands next to a doormat on a porch, staring at you. Caption: welcome. you're armless now."
+      "alt": "Gondola stands next to a doormat on a porch, staring at you. Caption: welcome. you're armless now.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 18155,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/23_welcome.webp"
     },
     {
       "file": "24_he_had_hands.png",
       "use": "someone sold",
       "caption": "he had hands.",
       "title": "he had hands.",
-      "alt": "A stick man with big hands walks away in the distance. Gondola stands in front, staying. Caption: he had hands."
+      "alt": "A stick man with big hands walks away in the distance. Gondola stands in front, staying. Caption: he had hands.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 18705,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/24_he_had_hands.webp"
     },
     {
       "file": "25_still_here.png",
       "use": "still here? / you still here?",
       "caption": "still here.",
       "title": "still here.",
-      "alt": "Snow falls at night. Gondola stands in it, a little snow on his head. Caption: still here."
+      "alt": "Snow falls at night. Gondola stands in it, a little snow on his head. Caption: still here.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 19778,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/25_still_here.webp"
     },
     {
       "file": "26_zoom_out.png",
       "use": "zoom out",
       "caption": "zoom out. he's still there.",
       "title": "zoom out. he's still there.",
-      "alt": "A wide green landscape with a tiny Gondola in the middle of it. Caption: zoom out. he's still there."
+      "alt": "A wide green landscape with a tiny Gondola in the middle of it. Caption: zoom out. he's still there.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 16316,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/26_zoom_out.webp"
     },
     {
       "file": "27_liquidations.png",
       "use": "liquidations",
       "caption": "liquidations. he read them all.",
       "title": "liquidations. he read them all.",
-      "alt": "A long red list of liquidations on the wall. Gondola stands in front of it, reading. Caption: liquidations. he read them all."
+      "alt": "A long red list of liquidations on the wall. Gondola stands in front of it, reading. Caption: liquidations. he read them all.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21515,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/27_liquidations.webp"
     },
     {
       "file": "28_ape.png",
       "use": "ape? / aping?",
       "caption": "everyone aped. he walked in slowly.",
       "title": "everyone aped. he walked in slowly.",
-      "alt": "Stick people sprint past screaming. Gondola walks in slowly behind them. Caption: everyone aped. he walked in slowly."
+      "alt": "Stick people sprint past screaming. Gondola walks in slowly behind them. Caption: everyone aped. he walked in slowly.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 27022,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/28_ape.webp"
     },
     {
       "file": "29_dyor.png",
       "use": "dyor / proof?",
       "caption": "the locks are public. check it yourself.",
       "title": "the locks are public. check it yourself.",
-      "alt": "A giant magnifying glass over a gold padlock. Gondola stands next to it. Caption: the locks are public. check it yourself."
+      "alt": "A giant magnifying glass over a gold padlock. Gondola stands next to it. Caption: the locks are public. check it yourself.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 24305,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/29_dyor.webp"
     },
     {
       "file": "30_wagmi.png",
       "use": "wagmi",
       "caption": "wagmi? we watch.",
       "title": "wagmi? we watch.",
-      "alt": "Five Gondolas stand in a row on a hill, all facing you. Caption: wagmi? we watch."
+      "alt": "Five Gondolas stand in a row on a hill, all facing you. Caption: wagmi? we watch.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21411,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/30_wagmi.webp"
     },
     {
       "file": "31_lfg.png",
       "use": "lfg",
       "caption": "lfg. slowly.",
       "title": "lfg. slowly.",
-      "alt": "Gondola walks along a green hill in long slow steps. Caption: lfg. slowly."
+      "alt": "Gondola walks along a green hill in long slow steps. Caption: lfg. slowly.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 17550,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/31_lfg.webp"
     },
     {
       "file": "32_monday.png",
       "use": "monday",
       "caption": "monday. he watched the coffee.",
       "title": "monday. he watched the coffee.",
-      "alt": "Gondola stands next to a café table with a steaming mug of coffee he cannot pick up. Caption: monday. he watched the coffee."
+      "alt": "Gondola stands next to a café table with a steaming mug of coffee he cannot pick up. Caption: monday. he watched the coffee.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 20205,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/32_monday.webp"
     },
     {
       "file": "33_weekend.png",
       "use": "weekend",
       "caption": "weekend. same spot.",
       "title": "weekend. same spot.",
-      "alt": "Gondola stands next to a penny-farthing bicycle on a sunny hill. Caption: weekend. same spot."
+      "alt": "Gondola stands next to a penny-farthing bicycle on a sunny hill. Caption: weekend. same spot.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 31478,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/33_weekend.webp"
     },
     {
       "file": "34_touch_grass.png",
       "use": "touch grass",
       "caption": "touching grass. with his feet.",
       "title": "touching grass. with his feet.",
-      "alt": "Gondola stands in tall grass with flowers. Caption: touching grass. with his feet."
+      "alt": "Gondola stands in tall grass with flowers. Caption: touching grass. with his feet.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 23739,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/34_touch_grass.webp"
     },
     {
       "file": "35_three_am.png",
       "use": "3am / cant sleep",
       "caption": "3am. still watching.",
       "title": "3am. still watching.",
-      "alt": "A dark room lit by an old monitor showing a chart. Gondola stands beside it. Caption: 3am. still watching."
+      "alt": "A dark room lit by an old monitor showing a chart. Gondola stands beside it. Caption: 3am. still watching.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 18596,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/35_three_am.webp"
     },
     {
       "file": "36_fomo.png",
       "use": "fomo",
       "caption": "fomo. he stayed.",
       "title": "fomo. he stayed.",
-      "alt": "Screaming stick people run off the right edge. Gondola stays exactly where he is. Caption: fomo. he stayed."
+      "alt": "Screaming stick people run off the right edge. Gondola stays exactly where he is. Caption: fomo. he stayed.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 23466,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/36_fomo.webp"
     },
     {
       "file": "37_panic.png",
       "use": "panic / should i panic",
       "caption": "panic? he doesn't have the hands for it.",
       "title": "panic? he doesn't have the hands for it.",
-      "alt": "A crowd of stick people panic with their hands in the air. Gondola stands calmly among them. Caption: panic? he doesn't have the hands for it."
+      "alt": "A crowd of stick people panic with their hands in the air. Gondola stands calmly among them. Caption: panic? he doesn't have the hands for it.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 28637,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/37_panic.webp"
     },
     {
       "file": "38_crab.png",
       "use": "crab / sideways",
       "caption": "sideways. he can wait.",
       "title": "sideways. he can wait.",
-      "alt": "A flat grey sideways chart on the wall. Gondola stands in front of it. Caption: sideways. he can wait."
+      "alt": "A flat grey sideways chart on the wall. Gondola stands in front of it. Caption: sideways. he can wait.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 16874,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/38_crab.webp"
     },
     {
       "file": "39_bot_buys.png",
       "use": "buy the dip? / who is buying?",
       "caption": "the bot buys. he watches.",
       "title": "the bot buys. he watches.",
-      "alt": "The grey gondola bot presses a green BUY button while Gondola watches. Caption: the bot buys. he watches."
+      "alt": "The grey gondola bot presses a green BUY button while Gondola watches. Caption: the bot buys. he watches.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 20464,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/39_bot_buys.webp"
     },
     {
       "file": "40_unlock.png",
       "use": "when do the locks unlock?",
       "caption": "locks open 4 years after they're made. check it yourself.",
       "title": "locks open 4 years after they're made. check it yourself.",
-      "alt": "A wall calendar reading 2030 next to a gold padlock and Gondola. Caption: locks open 4 years after they're made. check it yourself."
+      "alt": "A wall calendar reading 2030 next to a gold padlock and Gondola. Caption: locks open 4 years after they're made. check it yourself.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 25208,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/40_unlock.webp"
     },
     {
       "file": "41_creed.png",
       "use": "gondola was not a mistake",
       "caption": "gondola was not a mistake.",
       "title": "gondola was not a mistake.",
-      "alt": "Gondola stands on a little hill under a big sky. Caption: gondola was not a mistake."
+      "alt": "Gondola stands on a little hill under a big sky. Caption: gondola was not a mistake.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21592,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/41_creed.webp"
     },
     {
       "file": "42_armless.png",
       "use": "are you a holder?",
       "caption": "armless.",
       "title": "armless.",
-      "alt": "Two Gondolas stand side by side on a hill, no arms between them. Caption: armless."
+      "alt": "Two Gondolas stand side by side on a hill, no arms between them. Caption: armless.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 18089,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/42_armless.webp"
     },
     {
       "file": "43_leaving.png",
       "use": "i'm out / leaving",
       "caption": "leaving? he'll be here.",
       "title": "leaving? he'll be here.",
-      "alt": "Sunset. Gondola walks slowly along the shore in long steps. Caption: leaving? he'll be here."
+      "alt": "Sunset. Gondola walks slowly along the shore in long steps. Caption: leaving? he'll be here.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 17967,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/43_leaving.webp"
     },
     {
       "file": "44_ser.png",
       "use": "ser / sir",
       "caption": "ser, he can't reply.",
       "title": "ser, he can't reply.",
-      "alt": "Gondola stands under an empty speech bubble. Caption: ser, he can't reply."
+      "alt": "Gondola stands under an empty speech bubble. Caption: ser, he can't reply.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 16381,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/44_ser.webp"
     },
     {
       "file": "45_news.png",
       "use": "bad news / did you see the news",
       "caption": "the news. he read it.",
       "title": "the news. he read it.",
-      "alt": "A newspaper lies on the floor in front of Gondola: market crash. Caption: the news. he read it."
+      "alt": "A newspaper lies on the floor in front of Gondola: market crash. Caption: the news. he read it.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 16456,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/45_news.webp"
     },
     {
       "file": "46_black_friday.png",
       "use": "black friday / sales",
       "caption": "black friday. he can't carry anything.",
       "title": "black friday. he can't carry anything.",
-      "alt": "A shop window with a big red sale sign. Gondola stands outside it, empty-legged. Caption: black friday. he can't carry anything."
+      "alt": "A shop window with a big red sale sign. Gondola stands outside it, empty-legged. Caption: black friday. he can't carry anything.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 21995,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/46_black_friday.webp"
     },
     {
       "file": "47_diamond_hands.png",
       "use": "diamond hands",
       "caption": "diamond hands? no hands.",
       "title": "diamond hands? no hands.",
-      "alt": "A sparkly blue diamond floats next to Gondola. Caption: diamond hands? no hands."
+      "alt": "A sparkly blue diamond floats next to Gondola. Caption: diamond hands? no hands.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 17798,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/47_diamond_hands.webp"
     },
     {
       "file": "48_campfire.png",
       "use": "late night / vibes",
       "caption": "he stayed up with the chart.",
       "title": "he stayed up with the chart.",
-      "alt": "Night, a campfire, a phone propped up showing a green chart. Gondola stands by it. Caption: he stayed up with the chart."
+      "alt": "Night, a campfire, a phone propped up showing a green chart. Gondola stands by it. Caption: he stayed up with the chart.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 20542,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/48_campfire.webp"
     },
     {
       "file": "49_fees.png",
       "use": "where do the fees go?",
       "caption": "fees go to the bot. it buys $gondola. every bag it buys gets locked.",
       "title": "fees go to the bot. it buys $gondola. every bag it buys gets locked.",
-      "alt": "The grey bot stands under falling coins next to a locked money bag. Caption: fees go to the bot. it buys $gondola. every bag it buys gets locked."
+      "alt": "The grey bot stands under falling coins next to a locked money bag. Caption: fees go to the bot. it buys $gondola. every bag it buys gets locked.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 28529,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/49_fees.webp"
     },
     {
       "file": "50_shake_out.png",
       "use": "shakeout / weak hands",
       "caption": "weak hands get shaken out. he has none.",
       "title": "weak hands get shaken out. he has none.",
-      "alt": "An earthquake: the ground cracks and stick people fall over. Gondola stands on the crack, unmoved. Caption: weak hands get shaken out. he has none."
+      "alt": "An earthquake: the ground cracks and stick people fall over. Gondola stands on the crack, unmoved. Caption: weak hands get shaken out. he has none.",
+      "w": 1200,
+      "h": 900,
+      "bytes": 25641,
+      "tw": 300,
+      "th": 225,
+      "thumb": "thumbs/50_shake_out.webp"
     }
   ],
   "pulled": [

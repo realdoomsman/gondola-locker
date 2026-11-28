@@ -8,7 +8,13 @@
       "use": "joining a chat, showing up, \"i'm here\", first reply under a post",
       "alt": "Gondola walks into a green field from the left, stops in the middle, turns to face you and blinks.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 82548,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/01_walk_in.webp"
     },
     {
       "file": "02_slow_blink.gif",
@@ -18,7 +24,13 @@
       "use": "reply to anything absurd; the deadpan stare",
       "alt": "Close-up of Gondola's face staring straight at you. Nothing happens. He blinks once, very slowly.",
       "seconds": 4.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 89979,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/02_slow_blink.webp"
     },
     {
       "file": "03_red_candles.gif",
@@ -28,7 +40,13 @@
       "use": "red day, dump, someone asks \"are you selling?\"",
       "alt": "Big red candles fall past Gondola from the top of the screen. He stands still in the middle: \"no hands.\"",
       "seconds": 4.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 212273,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/03_red_candles.webp"
     },
     {
       "file": "04_sell_button.gif",
@@ -38,7 +56,13 @@
       "use": "someone tells you to sell, \"just press the button\", shill for a rotation",
       "alt": "A phone with a big red SELL button buzzes and flashes next to Gondola. He looks at it. Nothing happens.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 184489,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/04_sell_button.webp"
     },
     {
       "file": "05_sunset.gif",
@@ -48,7 +72,13 @@
       "use": "end of the day, evening post, calm after a crazy chart",
       "alt": "Gondola stands on a little hill by the sea, seen from behind, watching the sun go down.",
       "seconds": 8.0,
-      "fps": 6
+      "fps": 6,
+      "w": 480,
+      "h": 480,
+      "bytes": 147285,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/05_sunset.webp"
     },
     {
       "file": "06_campfire.gif",
@@ -58,7 +88,13 @@
       "use": "gn, late night chat, quiet day, waiting",
       "alt": "Night. Gondola stands by a crackling campfire and watches it.",
       "seconds": 4.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 91947,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/06_campfire.webp"
     },
     {
       "file": "07_walk_out.gif",
@@ -68,7 +104,13 @@
       "use": "\"i'm out\", logging off, leaving a bad conversation",
       "alt": "Gondola stands facing you, then turns and calmly walks out of frame to the right. The field stays empty.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 58283,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/07_walk_out.webp"
     },
     {
       "file": "08_wind.gif",
@@ -78,7 +120,13 @@
       "use": "fud storm, everyone shaking out, \"hold on\" moments",
       "alt": "A strong wind blows across the field: grass bends, leaves and a paper that says \"sell\" fly past. Gondola stays.",
       "seconds": 4.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 203320,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/08_wind.webp"
     },
     {
       "file": "09_rain.gif",
@@ -88,7 +136,13 @@
       "use": "red day, bad news, everyone sad on the timeline",
       "alt": "Gray sky, heavy rain. Gondola stands in the rain getting wet, watching. He doesn't move.",
       "seconds": 4.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 247705,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/09_rain.webp"
     },
     {
       "file": "10_snowdola.gif",
@@ -98,7 +152,13 @@
       "use": "cold market, winter, \"it's been quiet\", snow days",
       "alt": "Snow falls on Gondola. A pile slowly builds on his head until it slides off. He keeps watching. \"snowdola.\"",
       "seconds": 6.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 308215,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/10_snowdola.webp"
     },
     {
       "file": "11_green_candles.gif",
@@ -108,7 +168,13 @@
       "use": "pump day, \"we're so back\", green candles",
       "alt": "Green candles climb up a big chart on the wall one by one while Gondola stands in front of it, seen from behind, watching.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 148063,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/11_green_candles.webp"
     },
     {
       "file": "12_padlock.gif",
@@ -118,7 +184,13 @@
       "use": "a new lock gets posted, \"what happens to the fees?\", receipts",
       "alt": "A big gold padlock sits open next to Gondola. The shackle drops and clicks shut. \"locked 4 years.\"",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 127900,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/12_padlock.webp"
     },
     {
       "file": "13_empty_quote.gif",
@@ -128,7 +200,13 @@
       "use": "gm, hello, reply to anything; the cult greeting",
       "alt": "Close-up of Gondola. A speech bubble pops up next to him. It is empty except for the quote marks: ” ”.",
       "seconds": 4.5,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 93582,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/13_empty_quote.webp"
     },
     {
       "file": "14_crowd_running.gif",
@@ -138,7 +216,13 @@
       "use": "panic in the chat, everyone selling, capitulation",
       "alt": "A crowd of stick people with big hands run screaming past Gondola on a city street. He stands still: \"just watch.\"",
       "seconds": 4.0,
-      "fps": 10
+      "fps": 10,
+      "w": 480,
+      "h": 480,
+      "bytes": 622068,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/14_crowd_running.webp"
     },
     {
       "file": "15_sunrise.gif",
@@ -148,7 +232,13 @@
       "use": "gm. the cult good morning is silence",
       "alt": "Dawn over a hill. The sky goes from night to day in crude colour steps while the sun comes up. Gondola watches from the hilltop. ” ”",
       "seconds": 6.0,
-      "fps": 6
+      "fps": 6,
+      "w": 480,
+      "h": 480,
+      "bytes": 69454,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/15_sunrise.webp"
     },
     {
       "file": "16_stars.gif",
@@ -158,7 +248,13 @@
       "use": "gn, late night, end of a long day",
       "alt": "Starry night with a moon. Stars twinkle, a shooting star crosses the sky. Gondola stands on a dark hill looking up at it.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 63780,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/16_stars.webp"
     },
     {
       "file": "17_notifications.gif",
@@ -168,7 +264,13 @@
       "use": "phone blowing up, alerts, the chat losing it",
       "alt": "A phone buzzes on the floor as alert after alert piles up: \"-38%\", \"it's over\", \"sell??\". Gondola stands next to it. \"he didn't check.\"",
       "seconds": 6.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 244056,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/17_notifications.webp"
     },
     {
       "file": "18_sideways.gif",
@@ -178,7 +280,13 @@
       "use": "boring chart, nothing happening, crab market",
       "alt": "A chart on the wall fills up with tiny flat candles going nowhere. Gondola stands in front of it and slowly blinks. \"day 41 of sideways.\"",
       "seconds": 6.0,
-      "fps": 6
+      "fps": 6,
+      "w": 480,
+      "h": 480,
+      "bytes": 124240,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/18_sideways.webp"
     },
     {
       "file": "19_had_hands.gif",
@@ -188,7 +296,13 @@
       "use": "someone sold the bottom, a paper-handed exit",
       "alt": "A stick man with big hands sprints in, slams a big red SELL button and runs off. Gondola stands next to it the whole time. \"he had hands.\"",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 136929,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/19_had_hands.webp"
     },
     {
       "file": "20_push_in.gif",
@@ -198,7 +312,13 @@
       "use": "stare at the chart, \"you seeing this?\", dramatic silence",
       "alt": "The camera slowly pushes in from Gondola standing in a field to a close-up of his face. He blinks once.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 147403,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/20_push_in.webp"
     },
     {
       "file": "21_painting.gif",
@@ -208,7 +328,13 @@
       "use": "lore posts, art, \"where is he now\", museums",
       "alt": "In a gallery, a framed landscape painting hangs on the wall. A tiny Gondola walks into the painting, stops in the middle and turns to look out at you.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 44752,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/21_painting.webp"
     },
     {
       "file": "22_not_a_mistake.gif",
@@ -218,7 +344,13 @@
       "use": "the creed; replies to \"this coin is a mistake\", lore",
       "alt": "Gondola stands on a museum plinth under a spotlight while the words appear one at a time: \"gondola was not a mistake.\"",
       "seconds": 6.0,
-      "fps": 6
+      "fps": 6,
+      "w": 480,
+      "h": 480,
+      "bytes": 126111,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/22_not_a_mistake.webp"
     },
     {
       "file": "23_you_have_hands.gif",
@@ -228,7 +360,13 @@
       "use": "someone posts their sell",
       "alt": "Close-up of Gondola looking at you as the words appear: \"you have hands.\" then \"that's your problem.\" He blinks.",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 112896,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/23_you_have_hands.webp"
     },
     {
       "file": "24_fud.gif",
@@ -238,7 +376,13 @@
       "use": "fud in the replies, someone calls it dead, trolls",
       "alt": "Speech bubbles saying \"dead coin\", \"rug\", \"sell now\", \"it's over\" fly at Gondola one by one and drop at his feet. He answers with an empty bubble: ” ”.",
       "seconds": 6.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 144080,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/24_fud.webp"
     },
     {
       "file": "25_time_passes.gif",
@@ -248,7 +392,13 @@
       "use": "long consolidation, \"how long have you been holding\", weekly recap",
       "alt": "Days and nights flash by over a field: the sun crosses the sky, it goes dark, the moon crosses, the sun comes back. Gondola stands there the whole time. \"still watching.\"",
       "seconds": 6.0,
-      "fps": 6
+      "fps": 6,
+      "w": 480,
+      "h": 480,
+      "bytes": 164538,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/25_time_passes.webp"
     },
     {
       "file": "26_elevator.gif",
@@ -258,7 +408,13 @@
       "use": "big dump, \"how are you holding up\", -40% days",
       "alt": "Gondola stands on top of a huge red candle. The candle sinks down to the floor and he goes down with it, still standing. \"-40%. he stood there.\"",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 120147,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/26_elevator.webp"
     },
     {
       "file": "27_green_rocket.gif",
@@ -268,7 +424,13 @@
       "use": "a coin pumps without you, fomo, \"did you buy?\"",
       "alt": "A green candle with a rocket flame blasts up past Gondola and out of the sky, leaving smoke puffs. He stays where he is. \"he didn't chase it.\"",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 204249,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/27_green_rocket.webp"
     },
     {
       "file": "28_armless.gif",
@@ -278,7 +440,13 @@
       "use": "welcome a new holder, someone posts their gondola, \"i'm in\"",
       "alt": "Gondola stands in a field. A second Gondola walks in from the right, stops next to him and turns to face you. They both just stand there. \"armless.\"",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 130171,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/28_armless.webp"
     },
     {
       "file": "29_lock_stack.gif",
@@ -288,7 +456,13 @@
       "use": "explaining the mechanic, lock receipts, \"what does the bot do?\"",
       "alt": "Gold padlocks drop from the top of the screen one by one and stack up next to Gondola. \"every bag the bot buys gets locked.\"",
       "seconds": 5.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 223173,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/29_lock_stack.webp"
     },
     {
       "file": "30_nod.gif",
@@ -298,7 +472,13 @@
       "use": "agree, \"noted\", \"yes\", acknowledging a lock receipt",
       "alt": "Gondola dips down twice by bending his long legs, his version of a nod.",
       "seconds": 4.0,
-      "fps": 8
+      "fps": 8,
+      "w": 480,
+      "h": 480,
+      "bytes": 72283,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/30_nod.webp"
     }
   ],
   "pulled": [

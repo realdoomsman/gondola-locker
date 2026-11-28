@@ -81,36 +81,40 @@
     setStat('pending-label', 'next lock');
     setStat('cult-count', 'soon');
     note(message);
-    ['[data-dev-locks]', '[data-bot-locks]'].forEach((sel) => $(sel).replaceChildren(el('p', 'empty', 'soon.')));
+    $('[data-dev-locks]').replaceChildren();
+    $('[data-bot-locks]').replaceChildren(placeholder('>no bags yet.', 'soon.'));
+    $('[data-other-locks]').replaceChildren();
     $('[data-wallets]').hidden = true;
     $('[data-recent]').hidden = true;
-    $('[data-other]').hidden = true;
+    refreshBoard();
   }
 
-  function lockItem(lock, label) {
+  // the lock posts reply to the pinned post; their numbers come from the bag number, so links stay put.
+  const PINNED = 4815162367;
+  const refreshBoard = () => window.Board && window.Board.refresh();
+
+  function placeholder(green, text) {
+    return window.Board.post({
+      no: PINNED + 1, name: 'gondola bot', quotes: [PINNED],
+      body: [el('span', 'quote', green), el('br'), text]
+    });
+  }
+
+  function lockItem(lock, { n, dev = false, other = null }) {
     const url = lockUrl(lock);
-    const item = el(url ? 'a' : 'div', 'lock');
-    if (url) {
-      item.href = url;
-      item.target = '_blank';
-      item.rel = 'noopener';
-    }
-    const icon = el('img', 'lock-icon');
-    icon.src = 'assets/props/padlock.png';
-    icon.alt = '';
-    icon.width = 215;
-    icon.height = 270;
-    icon.loading = 'lazy';
-    const body = el('span', 'lock-body');
-    const head = el('span', 'lock-head');
-    head.append(el('span', 'lock-no', label), el('span', 'lock-amount', `${tokens(lock.amount)} $gondola`));
-    body.append(head, el('span', 'lock-dates', `locked ${day(lock.createdAt)} · unlocks ${day(lock.unlockAt)}`));
-    if (num(lock.withdrawn) > 0) body.append(el('span', 'lock-dates', `withdrawn so far: ${tokens(lock.withdrawn)}`));
+    const body = [];
+    const line = (...parts) => { body.push(el('br'), ...parts); };
+    body.push(el('span', 'quote', other
+      ? `>not counted (${other})`
+      : `>bag #${n}${dev ? ', the dev bag' : ''}. locked 4 years. no hands.`));
+    line(el('span', 'lock-amount', `${tokens(lock.amount)} $gondola`));
+    line(`locked ${day(lock.createdAt)} · unlocks ${day(lock.unlockAt)}`);
+    if (num(lock.withdrawn) > 0) line(`withdrawn so far: ${tokens(lock.withdrawn)}`);
     const emptied = lock.closed || (num(lock.withdrawn) ?? 0) >= (num(lock.amount) ?? Infinity);
     if (!emptied && G.base58.test(lock.recipient || '')) {
-      body.append(el('span', 'lock-dates', lock.recipient === lock.sender
+      line(lock.recipient === lock.sender
         ? `after unlock: back to the ${lock.source === 'dev' ? 'dev' : 'bot'} wallet (${short(lock.recipient)})`
-        : `recipient: ${short(lock.recipient)}`));
+        : `recipient: ${short(lock.recipient)}`);
     }
     const badges = el('span', 'badges');
     badges.append(lock.cancelable === false ? el('span', 'badge', "can't be canceled") : el('span', 'badge badge-warn', 'cancelable'));
@@ -118,10 +122,23 @@
     if (lock.canceledAt) badges.append(el('span', 'badge badge-warn', 'canceled'));
     else if (lock.closed) badges.append(el('span', 'badge badge-warn', 'closed'));
     if (lock.canTopup) badges.append(el('span', 'badge badge-warn', 'can be topped up'));
-    body.append(badges);
-    if (url) body.append(el('span', 'lock-go', 'open on streamflow ↗'));
-    item.append(icon, body);
-    return item;
+    line(badges);
+    if (url) {
+      const link = el('a', null, 'open on streamflow');
+      Object.assign(link, { href: url, target: '_blank', rel: 'noopener' });
+      const wrap = el('span', 'brackets');
+      wrap.append(link);
+      line(wrap);
+    }
+    const time = num(lock.createdAt) !== null ? window.Board.stamp(lock.createdAt * 1000) : '';
+    return window.Board.post({
+      no: other ? 4815179000 + n : 4815170000 + n,
+      name: dev ? 'dev' : 'gondola bot',
+      time,
+      file: { href: 'assets/props/padlock.png', name: other ? `stream-${n}.png` : `bag-${n}.png`, alt: 'a padlock', pixel: true },
+      quotes: [PINNED],
+      body
+    });
   }
 
   function renderLocks(log) {
@@ -130,20 +147,19 @@
     const bot = locks.filter((lock) => lock.source !== 'dev');
     // one numbering for every lock, oldest first, so the dev lock is bag #1 (matches the receipts and the art).
     const all = [...locks].sort((a, b) => (num(a.createdAt) ?? 0) - (num(b.createdAt) ?? 0));
-    const no = (lock) => `bag #${all.indexOf(lock) + 1}`;
-    const devBox = $('[data-dev-locks]');
-    const botBox = $('[data-bot-locks]');
-    devBox.replaceChildren(...(dev.length
-      ? dev.map((lock) => lockItem(lock, `${no(lock)} · the dev bag`))
-      : [el('p', 'empty', 'the dev lock isn\'t listed yet.')]));
-    botBox.replaceChildren(...(bot.length
-      ? [...bot].sort((a, b) => (num(b.createdAt) ?? 0) - (num(a.createdAt) ?? 0)).map((lock) => lockItem(lock, no(lock)))
-      : [el('p', 'empty', 'no bags yet. the first one gets locked after the first buy.')]));
+    const no = (lock) => all.indexOf(lock) + 1;
+    $('[data-dev-locks]').replaceChildren(...dev.map((lock) => lockItem(lock, { n: no(lock), dev: true })));
+    $('[data-bot-locks]').replaceChildren(...(bot.length
+      ? [...bot].sort((a, b) => (num(a.createdAt) ?? 0) - (num(b.createdAt) ?? 0)).map((lock) => lockItem(lock, { n: no(lock) }))
+      : [placeholder('>no bot bags yet.', 'the first one gets locked after the first buy.')]));
     // streams the keeper left out of every number (closed, cancelable, transferable or top-up). normally none.
     const others = Array.isArray(log.other_streams) ? log.other_streams.filter((s) => s && typeof s === 'object') : [];
-    $('[data-other]').hidden = !others.length;
-    $('[data-other-locks]').replaceChildren(...others.map((s) => lockItem(s,
-      `not counted${Array.isArray(s.excluded) && s.excluded.length ? ` (${s.excluded.map((r) => (r === 'topup' ? 'top-up' : String(r))).join(', ')})` : ''}`)));
+    $('[data-other-locks]').replaceChildren(...others.map((s, i) => lockItem(s, {
+      n: i + 1,
+      other: Array.isArray(s.excluded) && s.excluded.length
+        ? s.excluded.map((r) => (r === 'topup' ? 'top-up' : String(r))).join(', ')
+        : 'not a lock'
+    })));
   }
 
   function renderWallets(log) {
@@ -242,6 +258,7 @@
       read !== null ? `read from the chain ${ago(read)}.` : ''
     ].filter(Boolean).join(' '));
     loaded = true;
+    refreshBoard();
   }
 
   async function load() {
@@ -262,6 +279,11 @@
     }
   }
 
+  document.addEventListener('board:update', () => {
+    if (!source()) return;
+    note('updating…');
+    load();
+  });
   load();
   if (source()) {
     setInterval(() => { if (!document.hidden) load(); }, REFRESH_MS);

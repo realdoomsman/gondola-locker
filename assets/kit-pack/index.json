@@ -4,97 +4,193 @@
       "file": "pfp/01_white.png",
       "title": "pfp: plain white",
       "alt": "Gondola, front-on, on plain white.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 6650,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-01_white.webp"
     },
     {
       "file": "pfp/02_blue.png",
       "title": "pfp: paint blue",
       "alt": "Gondola on flat MS Paint blue.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 6663,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-02_blue.webp"
     },
     {
       "file": "pfp/03_sky.png",
       "title": "pfp: sky and grass",
       "alt": "Gondola standing on a green hill under a blue sky.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 10713,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-03_sky.webp"
     },
     {
       "file": "pfp/04_sunset.png",
       "title": "pfp: sunset",
       "alt": "Gondola in front of a striped MS Paint sunset over the sea.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 9342,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-04_sunset.webp"
     },
     {
       "file": "pfp/05_night.png",
       "title": "pfp: night",
       "alt": "Gondola on a dark hill at night with stars and a crescent moon.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 8428,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-05_night.webp"
     },
     {
       "file": "pfp/06_red.png",
       "title": "pfp: red candles",
       "alt": "Gondola in front of a red candle chart falling from top left to bottom right.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 8570,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-06_red.webp"
     },
     {
       "file": "pfp/07_green.png",
       "title": "pfp: green candles",
       "alt": "Gondola in front of a green candle chart climbing to the top right.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 8649,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-07_green.webp"
     },
     {
       "file": "pfp/08_gold.png",
       "title": "pfp: gold",
       "alt": "Gondola on a gold striped background.",
-      "tag": "pfp"
+      "tag": "pfp",
+      "w": 800,
+      "h": 800,
+      "bytes": 33383,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/pfp-08_gold.webp"
     },
     {
       "file": "banner/01_banner_sunset.png",
       "title": "X header: sunset",
       "alt": "X header: striped MS Paint sunset over the sea, the gondola logo in the middle with no hands. under it, Gondola standing on a green hill on the right. Small red candles fall in the top left.",
-      "tag": "banner"
+      "tag": "banner",
+      "w": 1500,
+      "h": 500,
+      "bytes": 20897,
+      "tw": 300,
+      "th": 100,
+      "thumb": "thumbs/banner-01_banner_sunset.webp"
     },
     {
       "file": "banner/02_banner_night.png",
       "title": "X header: night",
       "alt": "X header: night sky with stars, the gondola logo in the middle with just watch. under it; on the right a campfire, a phone showing a green chart, and Gondola.",
-      "tag": "banner"
+      "tag": "banner",
+      "w": 1500,
+      "h": 500,
+      "bytes": 19197,
+      "tw": 300,
+      "th": 100,
+      "thumb": "thumbs/banner-02_banner_night.webp"
     },
     {
       "file": "banner/03_banner_chart.png",
       "title": "X header: red chart",
       "alt": "X header: a long red candle chart on a whiteboard, the gondola logo under it in the middle, Gondola standing on the right.",
-      "tag": "banner"
+      "tag": "banner",
+      "w": 1500,
+      "h": 500,
+      "bytes": 16979,
+      "tw": 300,
+      "th": 100,
+      "thumb": "thumbs/banner-03_banner_chart.webp"
     },
     {
       "file": "templates/01_caption_bar.png",
       "title": "template: caption bar",
       "alt": "Template: an empty white caption bar across the top, Gondola standing on a green hill under it.",
-      "tag": "template"
+      "tag": "template",
+      "w": 1200,
+      "h": 1200,
+      "bytes": 13222,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/templates-01_caption_bar.webp"
     },
     {
       "file": "templates/02_blank_button.png",
       "title": "template: blank button",
       "alt": "Template: a giant phone with a red candle chart and a big red button with nothing written on it; Gondola looks at it. Write your own button label.",
-      "tag": "template"
+      "tag": "template",
+      "w": 1200,
+      "h": 1200,
+      "bytes": 14859,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/templates-02_blank_button.webp"
     },
     {
       "file": "templates/03_everyone_vs_him.png",
       "title": "template: everyone vs him",
       "alt": "Template: two empty label boxes, one over a panicking crowd with their hands up, one over Gondola standing calmly.",
-      "tag": "template"
+      "tag": "template",
+      "w": 1200,
+      "h": 1200,
+      "bytes": 20837,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/templates-03_everyone_vs_him.webp"
     },
     {
       "file": "templates/04_them_him.png",
       "title": "template: them / him",
       "alt": "Template: two stacked panels with empty caption boxes. Top: a screaming stick man with big hands. Bottom: Gondola, standing.",
-      "tag": "template"
+      "tag": "template",
+      "w": 1200,
+      "h": 1200,
+      "bytes": 16146,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/templates-04_them_him.webp"
     },
     {
       "file": "templates/05_whiteboard.png",
       "title": "template: whiteboard",
       "alt": "Template: a big empty whiteboard on the wall with Gondola standing in front of it. Draw a chart or write anything.",
-      "tag": "template"
+      "tag": "template",
+      "w": 1200,
+      "h": 1200,
+      "bytes": 12154,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/templates-05_whiteboard.webp"
     }
   ],
   "pulled": [

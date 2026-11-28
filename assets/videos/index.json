@@ -4,7 +4,13 @@
       "file": "gondola-trailer.mp4",
       "title": "gondola trailer",
       "wide": "gondola-trailer-wide.mp4",
-      "poster": "gondola-trailer-poster.jpg"
+      "poster": "gondola-trailer-poster.jpg",
+      "w": 1080,
+      "h": 1080,
+      "bytes": 131712,
+      "tw": 300,
+      "th": 300,
+      "thumb": "thumbs/gondola-trailer-poster.webp"
     }
   ],
   "pulled": [
