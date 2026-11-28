@@ -1,0 +1,276 @@
+{
+  "items": [
+    {
+      "file": "01_gm.png",
+      "webp": "01_gm.webp",
+      "emoji": "☀️",
+      "title": "” ”",
+      "alt": "Gondola stands under an empty quote: ” ” (the gm)."
+    },
+    {
+      "file": "02_empty_quote.png",
+      "webp": "02_empty_quote.webp",
+      "emoji": "💬",
+      "title": "” ”",
+      "alt": "Just the empty quote ” ”, big, with a tiny Gondola under it."
+    },
+    {
+      "file": "03_no_hands.png",
+      "webp": "03_no_hands.webp",
+      "emoji": "🚫",
+      "title": "no hands.",
+      "alt": "Gondola stands, legs apart. Caption: no hands."
+    },
+    {
+      "file": "04_just_watch.png",
+      "webp": "04_just_watch.webp",
+      "emoji": "👀",
+      "title": "just watch.",
+      "alt": "Gondola seen from behind on a little green hill. Caption: just watch."
+    },
+    {
+      "file": "05_noted.png",
+      "webp": "05_noted.webp",
+      "emoji": "📝",
+      "title": "noted.",
+      "alt": "Gondola squats front-on, knees out, staring at you. Caption: noted."
+    },
+    {
+      "file": "06_he_saw.png",
+      "webp": "06_he_saw.webp",
+      "emoji": "👁",
+      "title": "he saw.",
+      "alt": "Gondola peeks up from the bottom edge, only his head showing. Caption: he saw."
+    },
+    {
+      "file": "07_gn.png",
+      "webp": "07_gn.webp",
+      "emoji": "🌙",
+      "title": "gn.",
+      "alt": "Gondola stands next to a yellow crescent moon. Caption: gn."
+    },
+    {
+      "file": "08_wen.png",
+      "webp": "08_wen.webp",
+      "emoji": "⏳",
+      "title": "wen?",
+      "alt": "Gondola stands next to an hourglass. Caption: wen?"
+    },
+    {
+      "file": "09_so_over.png",
+      "webp": "09_so_over.webp",
+      "emoji": "📉",
+      "title": "so over.",
+      "alt": "Red candles fall behind Gondola. Caption: so over."
+    },
+    {
+      "file": "10_so_back.png",
+      "webp": "10_so_back.webp",
+      "emoji": "📈",
+      "title": "so back.",
+      "alt": "Green candles climb behind Gondola. Caption: so back."
+    },
+    {
+      "file": "11_still_here.png",
+      "webp": "11_still_here.webp",
+      "emoji": "🧍",
+      "title": "still here.",
+      "alt": "Gondola stands with a cobweb between his legs. Caption: still here."
+    },
+    {
+      "file": "12_armless.png",
+      "webp": "12_armless.webp",
+      "emoji": "🦵",
+      "title": "armless.",
+      "alt": "Two Gondolas stand side by side. Caption: armless."
+    },
+    {
+      "file": "13_he_had_hands.png",
+      "webp": "13_he_had_hands.webp",
+      "emoji": "🏃",
+      "title": "he had hands.",
+      "alt": "A stick man with big hands runs off. Caption: he had hands."
+    },
+    {
+      "file": "14_looked.png",
+      "webp": "14_looked.webp",
+      "emoji": "📱",
+      "title": "he looked at it.",
+      "alt": "Gondola stands next to a phone with a red SELL button, looking at it. Caption: he looked at it."
+    },
+    {
+      "file": "15_locked.png",
+      "webp": "15_locked.webp",
+      "emoji": "🔒",
+      "title": "locked 4 years.",
+      "alt": "A gold padlock next to Gondola. Caption: locked 4 years."
+    },
+    {
+      "file": "16_check_it.png",
+      "webp": "16_check_it.webp",
+      "emoji": "🔍",
+      "title": "check it yourself.",
+      "alt": "A magnifying glass over a padlock, Gondola beside it. Caption: check it yourself."
+    },
+    {
+      "file": "17_not_a_mistake.png",
+      "webp": "17_not_a_mistake.webp",
+      "emoji": "✅",
+      "title": "gondola was not a mistake.",
+      "alt": "Gondola in a gold picture frame. Caption: gondola was not a mistake."
+    },
+    {
+      "file": "18_sit.png",
+      "webp": "18_sit.webp",
+      "emoji": "🪑",
+      "title": "watching.",
+      "alt": "Gondola sits on a wooden chair, watching. Caption: watching."
+    },
+    {
+      "file": "19_walk.png",
+      "webp": "19_walk.webp",
+      "emoji": "🚶",
+      "title": "omw. slowly.",
+      "alt": "Gondola walks in long slow steps. Caption: omw. slowly."
+    },
+    {
+      "file": "20_campfire.png",
+      "webp": "20_campfire.webp",
+      "emoji": "🔥",
+      "title": "campfire",
+      "alt": "Gondola, seen from behind, stands by a little campfire. No caption."
+    },
+    {
+      "file": "21_coffee.png",
+      "webp": "21_coffee.webp",
+      "emoji": "☕",
+      "title": "monday.",
+      "alt": "Gondola stands next to a café table with a mug of coffee. Caption: monday."
+    },
+    {
+      "file": "22_toilet.png",
+      "webp": "22_toilet.webp",
+      "emoji": "🚽",
+      "title": "thinking.",
+      "alt": "Gondola sits on the toilet, staring. Caption: thinking."
+    },
+    {
+      "file": "23_weekend.png",
+      "webp": "23_weekend.webp",
+      "emoji": "🚲",
+      "title": "weekend.",
+      "alt": "Gondola stands next to his penny-farthing. Caption: weekend."
+    },
+    {
+      "file": "24_zoom_out.png",
+      "webp": "24_zoom_out.webp",
+      "emoji": "🔭",
+      "title": "zoom out.",
+      "alt": "A tiny Gondola alone in a big empty space. Caption: zoom out."
+    },
+    {
+      "file": "25_ok.png",
+      "webp": "25_ok.webp",
+      "emoji": "👌",
+      "title": "ok.",
+      "alt": "Gondola, seen from behind, walks off on a hill. Caption: ok."
+    },
+    {
+      "file": "26_bot_bought.png",
+      "webp": "26_bot_bought.webp",
+      "emoji": "🤖",
+      "title": "the bot bought.",
+      "alt": "The grey gondola bot with its arms up. Caption: the bot bought."
+    },
+    {
+      "file": "27_green_day.png",
+      "webp": "27_green_day.webp",
+      "emoji": "🟢",
+      "title": "green day. same face.",
+      "alt": "A green arrow up next to Gondola. Caption: green day. same face."
+    },
+    {
+      "file": "28_red_day.png",
+      "webp": "28_red_day.webp",
+      "emoji": "🔴",
+      "title": "red day. same face.",
+      "alt": "A red arrow down next to Gondola. Caption: red day. same face."
+    },
+    {
+      "file": "29_fud.png",
+      "webp": "29_fud.webp",
+      "emoji": "📢",
+      "title": "fud? noted.",
+      "alt": "A red megaphone points at Gondola. Caption: fud? noted."
+    },
+    {
+      "file": "30_welcome.png",
+      "webp": "30_welcome.webp",
+      "emoji": "🤝",
+      "title": "welcome, armless.",
+      "alt": "Gondola stands by a doormat. Caption: welcome, armless."
+    }
+  ],
+  "pulled": [
+    "01_gm.png",
+    "01_gm.webp",
+    "02_empty_quote.png",
+    "02_empty_quote.webp",
+    "03_no_hands.png",
+    "03_no_hands.webp",
+    "04_just_watch.png",
+    "04_just_watch.webp",
+    "05_noted.png",
+    "05_noted.webp",
+    "06_he_saw.png",
+    "06_he_saw.webp",
+    "07_gn.png",
+    "07_gn.webp",
+    "08_wen.png",
+    "08_wen.webp",
+    "09_so_over.png",
+    "09_so_over.webp",
+    "10_so_back.png",
+    "10_so_back.webp",
+    "11_still_here.png",
+    "11_still_here.webp",
+    "12_armless.png",
+    "12_armless.webp",
+    "13_he_had_hands.png",
+    "13_he_had_hands.webp",
+    "14_looked.png",
+    "14_looked.webp",
+    "15_locked.png",
+    "15_locked.webp",
+    "16_check_it.png",
+    "16_check_it.webp",
+    "17_not_a_mistake.png",
+    "17_not_a_mistake.webp",
+    "18_sit.png",
+    "18_sit.webp",
+    "19_walk.png",
+    "19_walk.webp",
+    "20_campfire.png",
+    "20_campfire.webp",
+    "21_coffee.png",
+    "21_coffee.webp",
+    "22_toilet.png",
+    "22_toilet.webp",
+    "23_weekend.png",
+    "23_weekend.webp",
+    "24_zoom_out.png",
+    "24_zoom_out.webp",
+    "25_ok.png",
+    "25_ok.webp",
+    "26_bot_bought.png",
+    "26_bot_bought.webp",
+    "27_green_day.png",
+    "27_green_day.webp",
+    "28_red_day.png",
+    "28_red_day.webp",
+    "29_fud.png",
+    "29_fud.webp",
+    "30_welcome.png",
+    "30_welcome.webp"
+  ]
+}

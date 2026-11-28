@@ -1,0 +1,4 @@
+screenshots/
+dev/
+__pycache__/
+*.pyc

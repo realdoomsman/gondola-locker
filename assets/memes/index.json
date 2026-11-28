@@ -1,0 +1,449 @@
+{
+  "items": [
+    {
+      "file": "01-red-chart-no-hands.png",
+      "caption": "no hands.",
+      "alt": "Gondola stands in front of a giant red falling candle chart on an office wall.",
+      "tags": [
+        "red-chart",
+        "no-hands",
+        "standing"
+      ]
+    },
+    {
+      "file": "02-down-30-watched.png",
+      "caption": "market down 30%. gondola watched.",
+      "alt": "Gondola seen from behind, looking up at a red chart that dumps off the board.",
+      "tags": [
+        "red-chart",
+        "watching",
+        "behind"
+      ]
+    },
+    {
+      "file": "03-green-he-watched.png",
+      "caption": "up 40%. he watched that too.",
+      "alt": "Gondola from behind in front of a big green chart going up and to the right.",
+      "tags": [
+        "green-chart",
+        "watching",
+        "behind"
+      ]
+    },
+    {
+      "file": "04-laptop-green.png",
+      "caption": "green. still no hands.",
+      "alt": "Gondola sits on a chair at a desk facing a laptop with a green chart. Nobody is typing.",
+      "tags": [
+        "green-chart",
+        "no-hands",
+        "sitting",
+        "desk"
+      ]
+    },
+    {
+      "file": "05-sell-button-phone.png",
+      "caption": "he was offered a sell button. he looked at it.",
+      "alt": "A giant phone with a red chart and a big red SELL button. Gondola stands beside it, looking.",
+      "tags": [
+        "sell-button",
+        "phone",
+        "canon-line"
+      ]
+    },
+    {
+      "file": "06-phone-in-grass.png",
+      "caption": "” ”",
+      "alt": "Night. A phone lies glowing in the grass, red SELL button lit. Gondola stands over it.",
+      "tags": [
+        "sell-button",
+        "phone",
+        "night",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "07-everyone-had-hands.png",
+      "caption": "everyone had hands.",
+      "alt": "A crowd of people screaming with their hands in the air under a red chart billboard. Gondola stands in the middle, completely still.",
+      "tags": [
+        "crowd",
+        "panic",
+        "hands",
+        "red-chart"
+      ]
+    },
+    {
+      "file": "08-everyone-ran.png",
+      "caption": "everyone ran. he stayed.",
+      "alt": "A giant red candle falls out of the sky like a meteor. People run away. Gondola stays where he is.",
+      "tags": [
+        "crowd",
+        "panic",
+        "red-candle"
+      ]
+    },
+    {
+      "file": "09-bag-1.png",
+      "caption": "bag #1. locked 4 years. no hands.",
+      "alt": "Gondola stands next to a big gold padlock. Lock receipt number one.",
+      "tags": [
+        "lock-receipt",
+        "padlock",
+        "no-hands"
+      ]
+    },
+    {
+      "file": "10-bag-2-beach.png",
+      "caption": "bag #2. locked 4 years. no hands.",
+      "alt": "Sunset beach. Gondola sits on a rock next to a padlock half buried in the sand.",
+      "tags": [
+        "lock-receipt",
+        "padlock",
+        "sunset",
+        "sitting"
+      ]
+    },
+    {
+      "file": "11-cant-be-canceled.png",
+      "caption": "locked 4 years. can't be canceled.",
+      "alt": "A money sack wrapped in a heavy chain with a padlock. Gondola stands next to it.",
+      "tags": [
+        "lock-receipt",
+        "padlock",
+        "chain"
+      ]
+    },
+    {
+      "file": "12-check-it-yourself.png",
+      "caption": "check it yourself.",
+      "alt": "Gondola from behind, looking at a huge monitor showing a crude Streamflow page: locked, cancelable no, unlocks in 4 years.",
+      "tags": [
+        "lock-receipt",
+        "streamflow",
+        "monitor",
+        "behind"
+      ]
+    },
+    {
+      "file": "13-sunset-empty.png",
+      "caption": "” ”",
+      "alt": "Gondola from behind on a beach, watching the sun go down. Tiny red candles in the sky.",
+      "tags": [
+        "sunset",
+        "watching",
+        "behind",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "14-hill-sunset-sit.png",
+      "caption": "the chart did things. he watched.",
+      "alt": "Gondola sits on a rock on a green hill at sunset, watching the sun.",
+      "tags": [
+        "sunset",
+        "sitting",
+        "watching"
+      ]
+    },
+    {
+      "file": "15-campfire-sit.png",
+      "caption": "” ”",
+      "alt": "Night, stars, a campfire. Gondola sits on a log by the fire, facing it.",
+      "tags": [
+        "campfire",
+        "night",
+        "sitting",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "16-field-quiet.png",
+      "caption": "it's quiet out here.",
+      "alt": "Sunny afternoon on a green hill. Gondola stands facing us next to a lone tree. Far up, one cloud has a little red chart in it.",
+      "tags": [
+        "field",
+        "day",
+        "standing"
+      ]
+    },
+    {
+      "file": "17-liquidation-desk.png",
+      "caption": "he walked in. he didn't touch anything.",
+      "alt": "An office at night. A monitor on the desk flashes LIQUIDATED in red. Gondola walks in.",
+      "tags": [
+        "liquidation",
+        "office",
+        "walking"
+      ]
+    },
+    {
+      "file": "18-rain-umbrella.png",
+      "caption": "can't hold an umbrella either.",
+      "alt": "Rainy grey city street. Gondola stands in the rain, soaked. An umbrella lies at his feet.",
+      "tags": [
+        "rain",
+        "city",
+        "standing"
+      ]
+    },
+    {
+      "file": "19-mountain-top.png",
+      "caption": "top of the chart. he just stood there.",
+      "alt": "A green mountain shaped like a chart going up. Tiny Gondola stands on the very top.",
+      "tags": [
+        "mountain",
+        "green-chart",
+        "tiny"
+      ]
+    },
+    {
+      "file": "21-you-have-hands.png",
+      "caption": "you have hands. that's your problem.",
+      "alt": "Left: a sweating man clutching a phone with both big hands. Right: Gondola, calm, no hands.",
+      "tags": [
+        "hands",
+        "canon-line",
+        "comparison"
+      ]
+    },
+    {
+      "file": "22-button-all-week.png",
+      "caption": "it's been there all week.",
+      "alt": "A big red arcade button labeled sell on a pedestal. Gondola stands next to it, not pressing it.",
+      "tags": [
+        "sell-button",
+        "standing"
+      ]
+    },
+    {
+      "file": "23-empty-quote.png",
+      "caption": "” ”",
+      "alt": "Plain white. Gondola, front, standing. Above him, his only quote: an empty one.",
+      "tags": [
+        "empty-quote",
+        "canon",
+        "standing"
+      ]
+    },
+    {
+      "file": "24-empty-quote-blue.png",
+      "caption": "” ”",
+      "alt": "Close-up of Gondola's face on MS Paint blue, legs cut off by the frame. An empty quote above.",
+      "tags": [
+        "empty-quote",
+        "close-up"
+      ]
+    },
+    {
+      "file": "25-not-a-mistake-museum.png",
+      "caption": "gondola was not a mistake.",
+      "alt": "A museum: Gondola from behind, looking at a framed painting of Gondola in a field.",
+      "tags": [
+        "creed",
+        "museum",
+        "painting",
+        "behind"
+      ]
+    },
+    {
+      "file": "26-not-a-mistake-field.png",
+      "caption": "gondola was not a mistake.",
+      "alt": "Wide sunny field. Small Gondola walks along the hill under a big sun.",
+      "tags": [
+        "creed",
+        "walking",
+        "field",
+        "wide"
+      ]
+    },
+    {
+      "file": "27-hands-for-sale.png",
+      "caption": "no thanks.",
+      "alt": "A market stall selling human hands, sign says hands $5. Gondola stands in front of it.",
+      "tags": [
+        "hands",
+        "market",
+        "no-hands"
+      ]
+    },
+    {
+      "file": "28-how-to-sell-book.png",
+      "caption": "chapter 1: use your hands.",
+      "alt": "Gondola sits on a chair looking at a book on the floor titled how to sell. It is upside down.",
+      "tags": [
+        "book",
+        "sell",
+        "sitting"
+      ]
+    },
+    {
+      "file": "29-starry-night.png",
+      "caption": "” ”",
+      "alt": "Gondola from behind, standing inside a crude MS Paint Starry Night.",
+      "tags": [
+        "painting",
+        "behind",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "30-the-scream.png",
+      "caption": "he had hands.",
+      "alt": "Crude MS Paint version of The Scream: the screaming man holds his face with both hands. Gondola stands next to him on the bridge, calm.",
+      "tags": [
+        "painting",
+        "panic",
+        "hands"
+      ]
+    },
+    {
+      "file": "31-sea-of-fog.png",
+      "caption": "just watch.",
+      "alt": "Gondola from behind on a rocky peak above a sea of fog, mountain tops in the distance.",
+      "tags": [
+        "painting",
+        "mountain",
+        "behind",
+        "cult"
+      ]
+    },
+    {
+      "file": "32-this-is-fine.png",
+      "caption": "” ”",
+      "alt": "The room is on fire and a red chart hangs on the wall. Gondola sits on a chair next to a coffee mug.",
+      "tags": [
+        "fire",
+        "red-chart",
+        "sitting",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "33-toilet-phone.png",
+      "caption": "phone's on the floor. it can stay there.",
+      "alt": "Gondola sits on the toilet. His phone is on the floor showing a red chart.",
+      "tags": [
+        "toilet",
+        "phone",
+        "red-chart",
+        "sitting"
+      ]
+    },
+    {
+      "file": "34-penny-farthing.png",
+      "caption": "no hands on the handlebars either.",
+      "alt": "Gondola rides a penny-farthing past a billboard with a red chart.",
+      "tags": [
+        "penny-farthing",
+        "riding",
+        "red-chart"
+      ]
+    },
+    {
+      "file": "35-four-panel.png",
+      "caption": "down. up. sideways. ” ”",
+      "alt": "Four panels: red chart, green chart, sideways chart, and Gondola standing in each. Last panel is just him.",
+      "tags": [
+        "comic",
+        "red-chart",
+        "green-chart",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "36-every-one-needs-hands.png",
+      "caption": "every one of these needs hands.",
+      "alt": "Five human hands float around Gondola, labeled buy, sell, ape, hedge, panic.",
+      "tags": [
+        "hands",
+        "narrative"
+      ]
+    },
+    {
+      "file": "37-the-armless.png",
+      "caption": "the armless. nobody says anything.",
+      "alt": "Sunset over the sea. A row of Gondolas seen from behind stands along a hill, all watching.",
+      "tags": [
+        "cult",
+        "armless",
+        "sunset",
+        "behind"
+      ]
+    },
+    {
+      "file": "38-wide-walk-red.png",
+      "caption": "market down. he went for a walk.",
+      "alt": "Wide: a giant red chart crashes across the sky like a mountain range. Gondola walks along the road below.",
+      "tags": [
+        "red-chart",
+        "walking",
+        "wide"
+      ]
+    },
+    {
+      "file": "39-wide-rooftop-dusk.png",
+      "caption": "” ”",
+      "alt": "Wide: a city rooftop at dusk. Gondola sits on an air-conditioning box, looking at the skyline.",
+      "tags": [
+        "city",
+        "dusk",
+        "sitting",
+        "wide",
+        "empty-quote"
+      ]
+    },
+    {
+      "file": "40-wide-gm.png",
+      "caption": "” ”",
+      "alt": "Wide white canvas: the word gm crossed out in red, an arrow to an empty quote. Gondola stands next to it.",
+      "tags": [
+        "gm",
+        "empty-quote",
+        "cult",
+        "wide"
+      ]
+    }
+  ],
+  "pulled": [
+    "01-red-chart-no-hands.png",
+    "02-down-30-watched.png",
+    "03-green-he-watched.png",
+    "04-laptop-green.png",
+    "05-sell-button-phone.png",
+    "06-phone-in-grass.png",
+    "07-everyone-had-hands.png",
+    "08-everyone-ran.png",
+    "09-bag-1.png",
+    "10-bag-2-beach.png",
+    "11-cant-be-canceled.png",
+    "12-check-it-yourself.png",
+    "13-sunset-empty.png",
+    "14-hill-sunset-sit.png",
+    "15-campfire-sit.png",
+    "16-field-quiet.png",
+    "17-liquidation-desk.png",
+    "18-rain-umbrella.png",
+    "19-mountain-top.png",
+    "21-you-have-hands.png",
+    "22-button-all-week.png",
+    "23-empty-quote.png",
+    "24-empty-quote-blue.png",
+    "25-not-a-mistake-museum.png",
+    "26-not-a-mistake-field.png",
+    "27-hands-for-sale.png",
+    "28-how-to-sell-book.png",
+    "29-starry-night.png",
+    "30-the-scream.png",
+    "31-sea-of-fog.png",
+    "32-this-is-fine.png",
+    "33-toilet-phone.png",
+    "34-penny-farthing.png",
+    "35-four-panel.png",
+    "36-every-one-needs-hands.png",
+    "37-the-armless.png",
+    "38-wide-walk-red.png",
+    "39-wide-rooftop-dusk.png",
+    "40-wide-gm.png"
+  ]
+}

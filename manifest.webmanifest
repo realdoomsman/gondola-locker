@@ -1,0 +1,13 @@
+{
+  "name": "gondola.",
+  "short_name": "gondola",
+  "description": "he has no hands. he can't sell.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffee",
+  "theme_color": "#99d9ea",
+  "icons": [
+    { "src": "assets/kit/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/kit/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

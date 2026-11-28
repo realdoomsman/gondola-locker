@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "file": "gondola-trailer.mp4",
+      "title": "gondola trailer",
+      "wide": "gondola-trailer-wide.mp4",
+      "poster": "gondola-trailer-poster.jpg"
+    }
+  ],
+  "pulled": [
+    "gondola-trailer-poster.jpg",
+    "gondola-trailer-wide.mp4",
+    "gondola-trailer.mp4"
+  ]
+}
