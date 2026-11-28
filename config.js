@@ -4,7 +4,7 @@
 // slash; rerun copy-assets.py after setting it (sitemap.xml + absolute share images).
 // The pump.fun link is derived from CA.
 window.GONDOLA = {
-  CA: '',
+  CA: 'ArrsHWAybe2qPLwMFpmcxf5GaT19ZQJ7bnPSyKhJFsEt',
   KEEPER_URL: 'https://keeper-production-ccd1128b.up.railway.app',
   X_URL: 'https://x.com/GondolaLocker',
   TG_STICKERS_URL: '',
