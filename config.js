@@ -6,7 +6,7 @@
 window.GONDOLA = {
   CA: '',
   KEEPER_URL: '',
-  X_URL: '',
+  X_URL: 'https://x.com/GondolaLocker',
   TG_STICKERS_URL: '',
   SITE_URL: 'https://gondola.locker'
 };
