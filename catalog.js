@@ -24,9 +24,9 @@
     return img;
   };
   const text = (item) => item.caption || item.title || '';
-  // the board speaks lowercase; alt text is written for screen readers, so it's trimmed and lowered here only
+  // visible words are the caption and the "when to post it" note; alt text stays on the <img> for screen readers
   const teaser = (item) => {
-    const words = (item.use || item.alt || '').toLowerCase();
+    const words = (item.use || '').toLowerCase();
     return words.length > 96 ? `${words.slice(0, 94).trim()}…` : words;
   };
   // a caption that is only ” ” shows the drawn one
@@ -84,7 +84,6 @@
     }
     words.replaceChildren();
     if (text(item)) words.append(heading(text(item)));
-    if (item.alt && item.alt !== text(item)) words.append(el('div', null, item.alt.toLowerCase()));
     if (item.use) words.append(el('div', 'use', `>${item.use.toLowerCase()}`));
     const buttons = [download(href, kind === 'gif' ? 'save gif' : 'save')];
     ['webp', 'mp4', 'webm', 'white'].forEach((key) => {
